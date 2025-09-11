@@ -1,4 +1,9 @@
-.vscode
-__pycache__
-*.pyc
+__pycache__/
+*.py[cod]
+*$py.class
+.vscode/
 .env
+.env.local
+.env.*.local
+*.log
+.DS_Store
