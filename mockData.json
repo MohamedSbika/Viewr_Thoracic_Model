@@ -1,0 +1,43 @@
+{
+  "establishments": [
+    {
+      "id": "est1",
+      "name": "Hospital A",
+      "patients": [
+        {
+          "id": "pat1",
+          "name": "John Doe",
+          "studies": [
+            { "id": "stu1", "name": "Study X" },
+            { "id": "stu2", "name": "Study Y" }
+          ]
+        },
+        {
+          "id": "pat2",
+          "name": "Jane Smith",
+          "studies": [
+            { "id": "stu3", "name": "Study Z" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "est2",
+      "name": "Clinic B",
+      "patients": [
+        {
+          "id": "pat3",
+          "name": "Alice Johnson",
+          "studies": [
+            { "id": "stu4", "name": "Study W" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "est3",
+      "name": "Health Center C",
+      "patients": []
+    }
+  ]
+}

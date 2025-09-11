@@ -1,0 +1,10 @@
+name: cxr-ai
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pytorch=2.5.1
+  - torchaudio
+  - torchvision
+  - pip

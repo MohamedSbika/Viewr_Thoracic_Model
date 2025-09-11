@@ -1,0 +1,2540 @@
+{
+  "success": true,
+  "metadata": {
+    "establishment_id": "EST_931FAE28",
+    "patient_id": "PAT_96B81382",
+    "study_id": "STU_E544CA44",
+    "image_dimensions": [
+      1024,
+      1024
+    ],
+    "original_image": {
+      "uploaded": true,
+      "filename": "00000001_000.png",
+      "size_bytes": 457171,
+      "url": "https://prodelo.s3.amazonaws.com/full-analysis/STU_E544CA44/fae04ed8-8625-4d93-ab0b-94b621c0c197.png?response-content-disposition=inline&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQCGTIJ7PD6YXRNUK%2F20250911%2Feu-west-3%2Fs3%2Faws4_request&X-Amz-Date=20250911T105000Z&X-Amz-Expires=604000&X-Amz-SignedHeaders=host&X-Amz-Signature=17cb64eb9c2ee123006cd5a38a8c4364fe7f75d76769cef71651949311360eb6",
+      "key": "full-analysis/STU_E544CA44/fae04ed8-8625-4d93-ab0b-94b621c0c197.png"
+    }
+  },
+  "classification": {
+    "probabilities": {
+      "Atelectasis": 0.6237590909004211,
+      "Consolidation": 0.5763642191886902,
+      "Infiltration": 0.6278549432754517,
+      "Pneumothorax": 0.5783740878105164,
+      "Edema": 0.5476782917976379,
+      "Emphysema": 0.623205304145813,
+      "Fibrosis": 0.6322149038314819,
+      "Effusion": 0.5970585346221924,
+      "Pneumonia": 0.5366494059562683,
+      "Pleural_Thickening": 0.62497878074646,
+      "Cardiomegaly": 0.6477869153022766,
+      "Nodule": 0.6245392560958862,
+      "Mass": 0.6050073504447937,
+      "Hernia": 0.5033813714981079,
+      "Lung Lesion": 0.5516191720962524,
+      "Fracture": 0.5716249942779541,
+      "Lung Opacity": 0.5969744920730591,
+      "Enlarged Cardiomediastinum": 0.6069396138191223
+    },
+    "significant_pathologies": [
+      "Atelectasis",
+      "Consolidation",
+      "Infiltration",
+      "Pneumothorax",
+      "Edema",
+      "Emphysema",
+      "Fibrosis",
+      "Effusion",
+      "Pneumonia",
+      "Pleural_Thickening",
+      "Cardiomegaly",
+      "Nodule",
+      "Mass",
+      "Hernia",
+      "Lung Lesion",
+      "Fracture",
+      "Lung Opacity",
+      "Enlarged Cardiomediastinum"
+    ],
+    "processing_time": 0.3883070945739746
+  },
+  "segmentation": {
+    "coverage_percent": {
+      "Left Clavicle": 0.5,
+      "Right Clavicle": 0.5,
+      "Left Scapula": 1.5,
+      "Right Scapula": 1.4,
+      "Left Lung": 4.1,
+      "Right Lung": 4,
+      "Left Hilus Pulmonis": 0.3,
+      "Right Hilus Pulmonis": 0.4,
+      "Heart": 2.6,
+      "Aorta": 0.3,
+      "Facies Diaphragmatica": 5.4,
+      "Mediastinum": 1.3,
+      "Weasand": 0.8,
+      "Spine": 3.1
+    },
+    "mask_shape": [
+      512,
+      512
+    ],
+    "anatomical_classes": [
+      "Left Clavicle",
+      "Right Clavicle",
+      "Left Scapula",
+      "Right Scapula",
+      "Left Lung",
+      "Right Lung",
+      "Left Hilus Pulmonis",
+      "Right Hilus Pulmonis",
+      "Heart",
+      "Aorta",
+      "Facies Diaphragmatica",
+      "Mediastinum",
+      "Weasand",
+      "Spine"
+    ],
+    "overlay": "/tmp/cxr-ai-outputs/patients/PAT_96B81382/studies/STU_E544CA44/full/segmentation_overlay_0a7fb6a7.png",
+    "overlay_upload": {
+      "uploaded": true,
+      "filename": "segmentation_overlay_0a7fb6a7.png",
+      "size_bytes": 688243,
+      "url": "https://prodelo.s3.amazonaws.com/full-analysis/STU_E544CA44/segmentation/ee787677-5f51-455d-9718-8be3b57e76b7.png?response-content-disposition=inline&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQCGTIJ7PD6YXRNUK%2F20250911%2Feu-west-3%2Fs3%2Faws4_request&X-Amz-Date=20250911T105003Z&X-Amz-Expires=604000&X-Amz-SignedHeaders=host&X-Amz-Signature=8d27cb24c547500499a7b99b7f9a814ece298e50a581743e612566b014d7ca91",
+      "key": "full-analysis/STU_E544CA44/segmentation/ee787677-5f51-455d-9718-8be3b57e76b7.png"
+    },
+    "individual_segment_uploads": {
+      "Left Clavicle": {
+        "uploaded": true,
+        "filename": "segment_left_clavicle_6c6501d1.png",
+        "size_bytes": 652246,
+        "url": "https://prodelo.s3.amazonaws.com/full-analysis/STU_E544CA44/segments/02563e3a-fe55-4b10-941e-ae3ef4713d48.png?response-content-disposition=inline&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQCGTIJ7PD6YXRNUK%2F20250911%2Feu-west-3%2Fs3%2Faws4_request&X-Amz-Date=20250911T105003Z&X-Amz-Expires=604000&X-Amz-SignedHeaders=host&X-Amz-Signature=84b8a880cd44c6d2138fa6183369fc985a73949c7cdec9742edbc9daaf8ceb59",
+        "key": "full-analysis/STU_E544CA44/segments/02563e3a-fe55-4b10-941e-ae3ef4713d48.png"
+      },
+      "Right Clavicle": {
+        "uploaded": true,
+        "filename": "segment_right_clavicle_e295a253.png",
+        "size_bytes": 648745,
+        "url": "https://prodelo.s3.amazonaws.com/full-analysis/STU_E544CA44/segments/e3305f2c-4f17-49d8-96df-d7e588338761.png?response-content-disposition=inline&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQCGTIJ7PD6YXRNUK%2F20250911%2Feu-west-3%2Fs3%2Faws4_request&X-Amz-Date=20250911T105004Z&X-Amz-Expires=604000&X-Amz-SignedHeaders=host&X-Amz-Signature=c3cb002da0fe4a53cf4408814d3fb7aed88c85bfca3de890afdc44ee4edde81f",
+        "key": "full-analysis/STU_E544CA44/segments/e3305f2c-4f17-49d8-96df-d7e588338761.png"
+      },
+      "Left Scapula": {
+        "uploaded": true,
+        "filename": "segment_left_scapula_a32272d5.png",
+        "size_bytes": 674315,
+        "url": "https://prodelo.s3.amazonaws.com/full-analysis/STU_E544CA44/segments/4e712430-22ed-4d3c-9020-05a20990da65.png?response-content-disposition=inline&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQCGTIJ7PD6YXRNUK%2F20250911%2Feu-west-3%2Fs3%2Faws4_request&X-Amz-Date=20250911T105004Z&X-Amz-Expires=604000&X-Amz-SignedHeaders=host&X-Amz-Signature=0983aae29670c4c76fdcbb410d50803a215d31b68ed0cd030f3268f1ac6fed12",
+        "key": "full-analysis/STU_E544CA44/segments/4e712430-22ed-4d3c-9020-05a20990da65.png"
+      },
+      "Right Scapula": {
+        "uploaded": true,
+        "filename": "segment_right_scapula_f137ef90.png",
+        "size_bytes": 663304,
+        "url": "https://prodelo.s3.amazonaws.com/full-analysis/STU_E544CA44/segments/15c8c73e-23af-4843-94a4-0398afcae958.png?response-content-disposition=inline&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQCGTIJ7PD6YXRNUK%2F20250911%2Feu-west-3%2Fs3%2Faws4_request&X-Amz-Date=20250911T105005Z&X-Amz-Expires=604000&X-Amz-SignedHeaders=host&X-Amz-Signature=05b83a305f1d4dd022be933139f85af16455048ccd0ee414bb83d002d0f9e52c",
+        "key": "full-analysis/STU_E544CA44/segments/15c8c73e-23af-4843-94a4-0398afcae958.png"
+      },
+      "Left Lung": {
+        "uploaded": true,
+        "filename": "segment_left_lung_17d5e703.png",
+        "size_bytes": 740467,
+        "url": "https://prodelo.s3.amazonaws.com/full-analysis/STU_E544CA44/segments/edf6d309-2751-455e-ad68-387c6fc42dd0.png?response-content-disposition=inline&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQCGTIJ7PD6YXRNUK%2F20250911%2Feu-west-3%2Fs3%2Faws4_request&X-Amz-Date=20250911T105005Z&X-Amz-Expires=604000&X-Amz-SignedHeaders=host&X-Amz-Signature=ae261d9f28d1ea687177bd03fb73c2a153b698549421f972a7ea02a81243f60c",
+        "key": "full-analysis/STU_E544CA44/segments/edf6d309-2751-455e-ad68-387c6fc42dd0.png"
+      },
+      "Right Lung": {
+        "uploaded": true,
+        "filename": "segment_right_lung_b367f682.png",
+        "size_bytes": 711833,
+        "url": "https://prodelo.s3.amazonaws.com/full-analysis/STU_E544CA44/segments/51445e9c-58ee-49b0-8b32-af41d4b82e6d.png?response-content-disposition=inline&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQCGTIJ7PD6YXRNUK%2F20250911%2Feu-west-3%2Fs3%2Faws4_request&X-Amz-Date=20250911T105006Z&X-Amz-Expires=604000&X-Amz-SignedHeaders=host&X-Amz-Signature=49b51b036e72fb409eeb6dd9ef4b94331f88ed52f1e4578d489516082f1eaf1c",
+        "key": "full-analysis/STU_E544CA44/segments/51445e9c-58ee-49b0-8b32-af41d4b82e6d.png"
+      },
+      "Left Hilus Pulmonis": {
+        "uploaded": true,
+        "filename": "segment_left_hilus_pulmonis_ee06a080.png",
+        "size_bytes": 651809,
+        "url": "https://prodelo.s3.amazonaws.com/full-analysis/STU_E544CA44/segments/87a2a5bf-4274-4763-ba98-46fdddf5f4ae.png?response-content-disposition=inline&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQCGTIJ7PD6YXRNUK%2F20250911%2Feu-west-3%2Fs3%2Faws4_request&X-Amz-Date=20250911T105007Z&X-Amz-Expires=604000&X-Amz-SignedHeaders=host&X-Amz-Signature=a07f4730be97236b21dd880a3ee59c4303466903eb5e23c0535c445a85b4c948",
+        "key": "full-analysis/STU_E544CA44/segments/87a2a5bf-4274-4763-ba98-46fdddf5f4ae.png"
+      },
+      "Right Hilus Pulmonis": {
+        "uploaded": true,
+        "filename": "segment_right_hilus_pulmonis_403536d9.png",
+        "size_bytes": 651667,
+        "url": "https://prodelo.s3.amazonaws.com/full-analysis/STU_E544CA44/segments/524fe994-15ee-4525-8458-85b18ada50f4.png?response-content-disposition=inline&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQCGTIJ7PD6YXRNUK%2F20250911%2Feu-west-3%2Fs3%2Faws4_request&X-Amz-Date=20250911T105007Z&X-Amz-Expires=604000&X-Amz-SignedHeaders=host&X-Amz-Signature=96477e9411194d1f9d484a5716aa8e9c6e31918afffe3a7a3fd6a35aad74282c",
+        "key": "full-analysis/STU_E544CA44/segments/524fe994-15ee-4525-8458-85b18ada50f4.png"
+      },
+      "Heart": {
+        "uploaded": true,
+        "filename": "segment_heart_784582a6.png",
+        "size_bytes": 681803,
+        "url": "https://prodelo.s3.amazonaws.com/full-analysis/STU_E544CA44/segments/f26ab708-766a-485d-8e92-7c3c4dffd209.png?response-content-disposition=inline&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQCGTIJ7PD6YXRNUK%2F20250911%2Feu-west-3%2Fs3%2Faws4_request&X-Amz-Date=20250911T105007Z&X-Amz-Expires=604000&X-Amz-SignedHeaders=host&X-Amz-Signature=eb7172168361adabfba92bd2662030157e8f365211e2524662c81dbc49bcdfb3",
+        "key": "full-analysis/STU_E544CA44/segments/f26ab708-766a-485d-8e92-7c3c4dffd209.png"
+      },
+      "Aorta": {
+        "uploaded": true,
+        "filename": "segment_aorta_0e1f4dd4.png",
+        "size_bytes": 650152,
+        "url": "https://prodelo.s3.amazonaws.com/full-analysis/STU_E544CA44/segments/780f7104-0edf-4195-9393-cb3ba377eeff.png?response-content-disposition=inline&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQCGTIJ7PD6YXRNUK%2F20250911%2Feu-west-3%2Fs3%2Faws4_request&X-Amz-Date=20250911T105008Z&X-Amz-Expires=604000&X-Amz-SignedHeaders=host&X-Amz-Signature=8d5012235716b4919eaa1f6b753fa7e6c9df07ca08ddf39cc1e0f01d1175519b",
+        "key": "full-analysis/STU_E544CA44/segments/780f7104-0edf-4195-9393-cb3ba377eeff.png"
+      },
+      "Facies Diaphragmatica": {
+        "uploaded": true,
+        "filename": "segment_facies_diaphragmatica_e4ae5911.png",
+        "size_bytes": 702368,
+        "url": "https://prodelo.s3.amazonaws.com/full-analysis/STU_E544CA44/segments/fb019178-176f-4616-a450-b1ce56ceed62.png?response-content-disposition=inline&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQCGTIJ7PD6YXRNUK%2F20250911%2Feu-west-3%2Fs3%2Faws4_request&X-Amz-Date=20250911T105008Z&X-Amz-Expires=604000&X-Amz-SignedHeaders=host&X-Amz-Signature=571482c9752790f41c145633d690e1fb916f377d7b2d529aa86cdfa95e549179",
+        "key": "full-analysis/STU_E544CA44/segments/fb019178-176f-4616-a450-b1ce56ceed62.png"
+      },
+      "Mediastinum": {
+        "uploaded": true,
+        "filename": "segment_mediastinum_02e87d22.png",
+        "size_bytes": 660252,
+        "url": "https://prodelo.s3.amazonaws.com/full-analysis/STU_E544CA44/segments/b0b385e2-8603-486d-b428-30ac6002a965.png?response-content-disposition=inline&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQCGTIJ7PD6YXRNUK%2F20250911%2Feu-west-3%2Fs3%2Faws4_request&X-Amz-Date=20250911T105009Z&X-Amz-Expires=604000&X-Amz-SignedHeaders=host&X-Amz-Signature=4e7aae82205416784e2132ce0341f1f2082890a47e5081ea5a5752d52717766d",
+        "key": "full-analysis/STU_E544CA44/segments/b0b385e2-8603-486d-b428-30ac6002a965.png"
+      },
+      "Weasand": {
+        "uploaded": true,
+        "filename": "segment_weasand_d1104318.png",
+        "size_bytes": 670615,
+        "url": "https://prodelo.s3.amazonaws.com/full-analysis/STU_E544CA44/segments/c1c11afc-b5f3-4b27-b7d5-6b6c1102aa47.png?response-content-disposition=inline&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQCGTIJ7PD6YXRNUK%2F20250911%2Feu-west-3%2Fs3%2Faws4_request&X-Amz-Date=20250911T105009Z&X-Amz-Expires=604000&X-Amz-SignedHeaders=host&X-Amz-Signature=f007be273533a205c5931130425a027eb16053784791f63dc15b8a04b6d4a4ac",
+        "key": "full-analysis/STU_E544CA44/segments/c1c11afc-b5f3-4b27-b7d5-6b6c1102aa47.png"
+      },
+      "Spine": {
+        "uploaded": true,
+        "filename": "segment_spine_936417ec.png",
+        "size_bytes": 674127,
+        "url": "https://prodelo.s3.amazonaws.com/full-analysis/STU_E544CA44/segments/a23ff1f4-c749-4c20-a6ed-0693e370b177.png?response-content-disposition=inline&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQCGTIJ7PD6YXRNUK%2F20250911%2Feu-west-3%2Fs3%2Faws4_request&X-Amz-Date=20250911T105010Z&X-Amz-Expires=604000&X-Amz-SignedHeaders=host&X-Amz-Signature=6af00934ca8cbc84909f043874a4a6c8db0078ef3b23548e3e114a93b490aeb0",
+        "key": "full-analysis/STU_E544CA44/segments/a23ff1f4-c749-4c20-a6ed-0693e370b177.png"
+      }
+    },
+    "processing_time": 0.9469559192657471
+  },
+  "gradcam": {
+    "activation_zones": {
+      "Atelectasis": {
+        "max_activation": 0.9997416734695435,
+        "mean_activation": 0.21723315119743347,
+        "activation_area": 0.1731109619140625,
+        "confidence": 0.6237590909004211
+      },
+      "Consolidation": {
+        "max_activation": 0.9997115731239319,
+        "mean_activation": 0.27936625480651855,
+        "activation_area": 0.16951370239257812,
+        "confidence": 0.5763642191886902
+      },
+      "Infiltration": {
+        "max_activation": 0.999068021774292,
+        "mean_activation": 0.37610650062561035,
+        "activation_area": 0.32228660583496094,
+        "confidence": 0.6278549432754517
+      },
+      "Pneumothorax": {
+        "max_activation": 0.9992082118988037,
+        "mean_activation": 0.2903427183628082,
+        "activation_area": 0.16707611083984375,
+        "confidence": 0.5783740878105164
+      },
+      "Edema": {
+        "max_activation": 0.9993417859077454,
+        "mean_activation": 0.09022475779056549,
+        "activation_area": 0.05206584930419922,
+        "confidence": 0.5476782917976379
+      },
+      "Emphysema": {
+        "max_activation": 0.9996880888938904,
+        "mean_activation": 0.1181250736117363,
+        "activation_area": 0.025803565979003906,
+        "confidence": 0.623205304145813
+      },
+      "Fibrosis": {
+        "max_activation": 0.9989822506904602,
+        "mean_activation": 0.20038092136383057,
+        "activation_area": 0.15269756317138672,
+        "confidence": 0.6322149038314819
+      },
+      "Effusion": {
+        "max_activation": 0.9997969269752502,
+        "mean_activation": 0.15090018510818481,
+        "activation_area": 0.10501480102539062,
+        "confidence": 0.5970585346221924
+      },
+      "Pneumonia": {
+        "max_activation": 0.999914288520813,
+        "mean_activation": 0.16136009991168976,
+        "activation_area": 0.1381692886352539,
+        "confidence": 0.5366494059562683
+      },
+      "Pleural_Thickening": {
+        "max_activation": 0.9996858835220337,
+        "mean_activation": 0.25838449597358704,
+        "activation_area": 0.13048267364501953,
+        "confidence": 0.62497878074646
+      },
+      "Cardiomegaly": {
+        "max_activation": 0.9991096258163452,
+        "mean_activation": 0.12766727805137634,
+        "activation_area": 0.0667266845703125,
+        "confidence": 0.6477869153022766
+      },
+      "Nodule": {
+        "max_activation": 0.9999209046363831,
+        "mean_activation": 0.22271670401096344,
+        "activation_area": 0.09199714660644531,
+        "confidence": 0.6245392560958862
+      },
+      "Mass": {
+        "max_activation": 0.9996431469917297,
+        "mean_activation": 0.2091646045446396,
+        "activation_area": 0.08041572570800781,
+        "confidence": 0.6050073504447937
+      },
+      "Hernia": {
+        "max_activation": 0.9989786744117737,
+        "mean_activation": 0.2729509174823761,
+        "activation_area": 0.20288848876953125,
+        "confidence": 0.5033813714981079
+      },
+      "Lung Lesion": {
+        "max_activation": 0.9999998807907104,
+        "mean_activation": 0.2204565405845642,
+        "activation_area": 0.15129661560058594,
+        "confidence": 0.5516191720962524
+      },
+      "Fracture": {
+        "max_activation": 0.9997554421424866,
+        "mean_activation": 0.207368403673172,
+        "activation_area": 0.1391582489013672,
+        "confidence": 0.5716249942779541
+      },
+      "Lung Opacity": {
+        "max_activation": 0.9996118545532227,
+        "mean_activation": 0.26107901334762573,
+        "activation_area": 0.1439504623413086,
+        "confidence": 0.5969744920730591
+      },
+      "Enlarged Cardiomediastinum": {
+        "max_activation": 0.9999998807907104,
+        "mean_activation": 0.12321305274963379,
+        "activation_area": 0.07970619201660156,
+        "confidence": 0.6069396138191223
+      }
+    },
+    "pathologies_analyzed": 18,
+    "overlays": {
+      "Atelectasis": "/tmp/cxr-ai-outputs/patients/PAT_96B81382/studies/STU_E544CA44/full/gradcam_Atelectasis_013b97.png",
+      "Consolidation": "/tmp/cxr-ai-outputs/patients/PAT_96B81382/studies/STU_E544CA44/full/gradcam_Consolidation_e25be6.png",
+      "Infiltration": "/tmp/cxr-ai-outputs/patients/PAT_96B81382/studies/STU_E544CA44/full/gradcam_Infiltration_5ff44a.png",
+      "Pneumothorax": "/tmp/cxr-ai-outputs/patients/PAT_96B81382/studies/STU_E544CA44/full/gradcam_Pneumothorax_302554.png",
+      "Edema": "/tmp/cxr-ai-outputs/patients/PAT_96B81382/studies/STU_E544CA44/full/gradcam_Edema_fcd08f.png",
+      "Emphysema": "/tmp/cxr-ai-outputs/patients/PAT_96B81382/studies/STU_E544CA44/full/gradcam_Emphysema_1a0699.png",
+      "Fibrosis": "/tmp/cxr-ai-outputs/patients/PAT_96B81382/studies/STU_E544CA44/full/gradcam_Fibrosis_402f84.png",
+      "Effusion": "/tmp/cxr-ai-outputs/patients/PAT_96B81382/studies/STU_E544CA44/full/gradcam_Effusion_a1c99d.png",
+      "Pneumonia": "/tmp/cxr-ai-outputs/patients/PAT_96B81382/studies/STU_E544CA44/full/gradcam_Pneumonia_553431.png",
+      "Pleural_Thickening": "/tmp/cxr-ai-outputs/patients/PAT_96B81382/studies/STU_E544CA44/full/gradcam_Pleural_Thickening_4a5b04.png",
+      "Cardiomegaly": "/tmp/cxr-ai-outputs/patients/PAT_96B81382/studies/STU_E544CA44/full/gradcam_Cardiomegaly_a74f8c.png",
+      "Nodule": "/tmp/cxr-ai-outputs/patients/PAT_96B81382/studies/STU_E544CA44/full/gradcam_Nodule_95ac26.png",
+      "Mass": "/tmp/cxr-ai-outputs/patients/PAT_96B81382/studies/STU_E544CA44/full/gradcam_Mass_42e243.png",
+      "Hernia": "/tmp/cxr-ai-outputs/patients/PAT_96B81382/studies/STU_E544CA44/full/gradcam_Hernia_94f07c.png",
+      "Lung Lesion": "/tmp/cxr-ai-outputs/patients/PAT_96B81382/studies/STU_E544CA44/full/gradcam_Lung_Lesion_34f8ca.png",
+      "Fracture": "/tmp/cxr-ai-outputs/patients/PAT_96B81382/studies/STU_E544CA44/full/gradcam_Fracture_a891ed.png",
+      "Lung Opacity": "/tmp/cxr-ai-outputs/patients/PAT_96B81382/studies/STU_E544CA44/full/gradcam_Lung_Opacity_2e8a99.png",
+      "Enlarged Cardiomediastinum": "/tmp/cxr-ai-outputs/patients/PAT_96B81382/studies/STU_E544CA44/full/gradcam_Enlarged_Cardiomediastinum_192a8a.png"
+    },
+    "overlay_uploads": {
+      "Atelectasis": {
+        "uploaded": true,
+        "filename": "gradcam_Atelectasis_013b97.png",
+        "size_bytes": 693391,
+        "url": "https://prodelo.s3.amazonaws.com/full-analysis/STU_E544CA44/gradcam/71ff1c01-c5ac-4c2a-b1b4-cb3269de29a0.png?response-content-disposition=inline&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQCGTIJ7PD6YXRNUK%2F20250911%2Feu-west-3%2Fs3%2Faws4_request&X-Amz-Date=20250911T105011Z&X-Amz-Expires=604000&X-Amz-SignedHeaders=host&X-Amz-Signature=c1d3d0b1439c51193235e4bbc7867fbaa6f81fbc1d1bd8f19a99148b6beec45c",
+        "key": "full-analysis/STU_E544CA44/gradcam/71ff1c01-c5ac-4c2a-b1b4-cb3269de29a0.png"
+      },
+      "Consolidation": {
+        "uploaded": true,
+        "filename": "gradcam_Consolidation_e25be6.png",
+        "size_bytes": 703540,
+        "url": "https://prodelo.s3.amazonaws.com/full-analysis/STU_E544CA44/gradcam/0f2f1c9b-181f-4c1c-a841-a168b77068f7.png?response-content-disposition=inline&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQCGTIJ7PD6YXRNUK%2F20250911%2Feu-west-3%2Fs3%2Faws4_request&X-Amz-Date=20250911T105011Z&X-Amz-Expires=604000&X-Amz-SignedHeaders=host&X-Amz-Signature=5a54c561821ce02a4f25b460ab374913e30bc45c8844c1cc15acd93212bf7413",
+        "key": "full-analysis/STU_E544CA44/gradcam/0f2f1c9b-181f-4c1c-a841-a168b77068f7.png"
+      },
+      "Infiltration": {
+        "uploaded": true,
+        "filename": "gradcam_Infiltration_5ff44a.png",
+        "size_bytes": 700259,
+        "url": "https://prodelo.s3.amazonaws.com/full-analysis/STU_E544CA44/gradcam/2f708249-91fb-4ef7-9595-d8c4a273610f.png?response-content-disposition=inline&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQCGTIJ7PD6YXRNUK%2F20250911%2Feu-west-3%2Fs3%2Faws4_request&X-Amz-Date=20250911T105012Z&X-Amz-Expires=604000&X-Amz-SignedHeaders=host&X-Amz-Signature=2a55014d286e5a90ccac4cedb9f100d4424b76043729cdcd3f376667053ed0ed",
+        "key": "full-analysis/STU_E544CA44/gradcam/2f708249-91fb-4ef7-9595-d8c4a273610f.png"
+      },
+      "Pneumothorax": {
+        "uploaded": true,
+        "filename": "gradcam_Pneumothorax_302554.png",
+        "size_bytes": 757606,
+        "url": "https://prodelo.s3.amazonaws.com/full-analysis/STU_E544CA44/gradcam/8b8948c7-4b4f-4d58-bc18-df76a3aa3fc2.png?response-content-disposition=inline&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQCGTIJ7PD6YXRNUK%2F20250911%2Feu-west-3%2Fs3%2Faws4_request&X-Amz-Date=20250911T105013Z&X-Amz-Expires=604000&X-Amz-SignedHeaders=host&X-Amz-Signature=fddc30dfe7ef010783452ee85304a813f2e5bc6a4772243c1c77ba46438d3971",
+        "key": "full-analysis/STU_E544CA44/gradcam/8b8948c7-4b4f-4d58-bc18-df76a3aa3fc2.png"
+      },
+      "Edema": {
+        "uploaded": true,
+        "filename": "gradcam_Edema_fcd08f.png",
+        "size_bytes": 682647,
+        "url": "https://prodelo.s3.amazonaws.com/full-analysis/STU_E544CA44/gradcam/02a031e4-dfe0-4918-829f-3dae63fa3cfa.png?response-content-disposition=inline&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQCGTIJ7PD6YXRNUK%2F20250911%2Feu-west-3%2Fs3%2Faws4_request&X-Amz-Date=20250911T105013Z&X-Amz-Expires=604000&X-Amz-SignedHeaders=host&X-Amz-Signature=ede9745c3bfc4a3f35db1e8c4bc1b5111d9880011eac3ba2a0f741403cf440e1",
+        "key": "full-analysis/STU_E544CA44/gradcam/02a031e4-dfe0-4918-829f-3dae63fa3cfa.png"
+      },
+      "Emphysema": {
+        "uploaded": true,
+        "filename": "gradcam_Emphysema_1a0699.png",
+        "size_bytes": 700954,
+        "url": "https://prodelo.s3.amazonaws.com/full-analysis/STU_E544CA44/gradcam/8f97c234-6ff2-4b94-8f89-e3cc8c16301d.png?response-content-disposition=inline&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQCGTIJ7PD6YXRNUK%2F20250911%2Feu-west-3%2Fs3%2Faws4_request&X-Amz-Date=20250911T105014Z&X-Amz-Expires=604000&X-Amz-SignedHeaders=host&X-Amz-Signature=4f49f939fd9f4145e983578caebca0aaf101a38dc2ee832eff0cccfc75c9a065",
+        "key": "full-analysis/STU_E544CA44/gradcam/8f97c234-6ff2-4b94-8f89-e3cc8c16301d.png"
+      },
+      "Fibrosis": {
+        "uploaded": true,
+        "filename": "gradcam_Fibrosis_402f84.png",
+        "size_bytes": 702213,
+        "url": "https://prodelo.s3.amazonaws.com/full-analysis/STU_E544CA44/gradcam/9c4e5069-e711-492a-9f33-16211f2b1de2.png?response-content-disposition=inline&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQCGTIJ7PD6YXRNUK%2F20250911%2Feu-west-3%2Fs3%2Faws4_request&X-Amz-Date=20250911T105015Z&X-Amz-Expires=604000&X-Amz-SignedHeaders=host&X-Amz-Signature=f6d941f1c12290270d6fb733cbbb0a815efc8f0915d895b14521d0c2d524e7b3",
+        "key": "full-analysis/STU_E544CA44/gradcam/9c4e5069-e711-492a-9f33-16211f2b1de2.png"
+      },
+      "Effusion": {
+        "uploaded": true,
+        "filename": "gradcam_Effusion_a1c99d.png",
+        "size_bytes": 724360,
+        "url": "https://prodelo.s3.amazonaws.com/full-analysis/STU_E544CA44/gradcam/a1d82d15-9933-4867-9e9b-07c4c45e9c15.png?response-content-disposition=inline&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQCGTIJ7PD6YXRNUK%2F20250911%2Feu-west-3%2Fs3%2Faws4_request&X-Amz-Date=20250911T105015Z&X-Amz-Expires=604000&X-Amz-SignedHeaders=host&X-Amz-Signature=bd0879e6a906e1b62688ea4f7d148b45d51fa5fc49e9d64b246e2e796b811e69",
+        "key": "full-analysis/STU_E544CA44/gradcam/a1d82d15-9933-4867-9e9b-07c4c45e9c15.png"
+      },
+      "Pneumonia": {
+        "uploaded": true,
+        "filename": "gradcam_Pneumonia_553431.png",
+        "size_bytes": 689865,
+        "url": "https://prodelo.s3.amazonaws.com/full-analysis/STU_E544CA44/gradcam/69b3e224-d881-4ec4-b8b5-94446264f9df.png?response-content-disposition=inline&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQCGTIJ7PD6YXRNUK%2F20250911%2Feu-west-3%2Fs3%2Faws4_request&X-Amz-Date=20250911T105016Z&X-Amz-Expires=604000&X-Amz-SignedHeaders=host&X-Amz-Signature=5098e50240db60ee59312d56daa06e1e14e50a52602cd9da7828e43d1d2acc16",
+        "key": "full-analysis/STU_E544CA44/gradcam/69b3e224-d881-4ec4-b8b5-94446264f9df.png"
+      },
+      "Pleural_Thickening": {
+        "uploaded": true,
+        "filename": "gradcam_Pleural_Thickening_4a5b04.png",
+        "size_bytes": 756028,
+        "url": "https://prodelo.s3.amazonaws.com/full-analysis/STU_E544CA44/gradcam/7cf037cc-23a4-48cd-9057-c9f078010de8.png?response-content-disposition=inline&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQCGTIJ7PD6YXRNUK%2F20250911%2Feu-west-3%2Fs3%2Faws4_request&X-Amz-Date=20250911T105017Z&X-Amz-Expires=604000&X-Amz-SignedHeaders=host&X-Amz-Signature=e70dc2d994515660f410ef646be920b56712bc5657aa251a8f8b299fe54c0eb3",
+        "key": "full-analysis/STU_E544CA44/gradcam/7cf037cc-23a4-48cd-9057-c9f078010de8.png"
+      },
+      "Cardiomegaly": {
+        "uploaded": true,
+        "filename": "gradcam_Cardiomegaly_a74f8c.png",
+        "size_bytes": 685166,
+        "url": "https://prodelo.s3.amazonaws.com/full-analysis/STU_E544CA44/gradcam/4d5472f6-209b-430e-b081-f3a1b15f82cc.png?response-content-disposition=inline&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQCGTIJ7PD6YXRNUK%2F20250911%2Feu-west-3%2Fs3%2Faws4_request&X-Amz-Date=20250911T105017Z&X-Amz-Expires=604000&X-Amz-SignedHeaders=host&X-Amz-Signature=7a91878d8a9e71c6232fbb95250a73d203221522211987f181b8768c16b7cc78",
+        "key": "full-analysis/STU_E544CA44/gradcam/4d5472f6-209b-430e-b081-f3a1b15f82cc.png"
+      },
+      "Nodule": {
+        "uploaded": true,
+        "filename": "gradcam_Nodule_95ac26.png",
+        "size_bytes": 711707,
+        "url": "https://prodelo.s3.amazonaws.com/full-analysis/STU_E544CA44/gradcam/51d35184-76f3-4172-8c22-c5e5ce732631.png?response-content-disposition=inline&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQCGTIJ7PD6YXRNUK%2F20250911%2Feu-west-3%2Fs3%2Faws4_request&X-Amz-Date=20250911T105018Z&X-Amz-Expires=604000&X-Amz-SignedHeaders=host&X-Amz-Signature=07482854b5fdd7937139dd4e0c4d77c251a8027851d9370dccc3b4333db3cebc",
+        "key": "full-analysis/STU_E544CA44/gradcam/51d35184-76f3-4172-8c22-c5e5ce732631.png"
+      },
+      "Mass": {
+        "uploaded": true,
+        "filename": "gradcam_Mass_42e243.png",
+        "size_bytes": 718021,
+        "url": "https://prodelo.s3.amazonaws.com/full-analysis/STU_E544CA44/gradcam/479050f4-1070-446f-be99-b9d88108ebb7.png?response-content-disposition=inline&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQCGTIJ7PD6YXRNUK%2F20250911%2Feu-west-3%2Fs3%2Faws4_request&X-Amz-Date=20250911T105019Z&X-Amz-Expires=604000&X-Amz-SignedHeaders=host&X-Amz-Signature=c6ac17d2ae0b257e90756785847b007d26939da152e1f299abc52e8361206995",
+        "key": "full-analysis/STU_E544CA44/gradcam/479050f4-1070-446f-be99-b9d88108ebb7.png"
+      },
+      "Hernia": {
+        "uploaded": true,
+        "filename": "gradcam_Hernia_94f07c.png",
+        "size_bytes": 681792,
+        "url": "https://prodelo.s3.amazonaws.com/full-analysis/STU_E544CA44/gradcam/c17d073d-97ce-4c7b-a2a7-71ba93a5e693.png?response-content-disposition=inline&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQCGTIJ7PD6YXRNUK%2F20250911%2Feu-west-3%2Fs3%2Faws4_request&X-Amz-Date=20250911T105019Z&X-Amz-Expires=604000&X-Amz-SignedHeaders=host&X-Amz-Signature=3f221c981984c8c2dc4c2c22e9aaf8cb8782b36fdf38c1031ff3dfeab8f4f733",
+        "key": "full-analysis/STU_E544CA44/gradcam/c17d073d-97ce-4c7b-a2a7-71ba93a5e693.png"
+      },
+      "Lung Lesion": {
+        "uploaded": true,
+        "filename": "gradcam_Lung_Lesion_34f8ca.png",
+        "size_bytes": 706690,
+        "url": "https://prodelo.s3.amazonaws.com/full-analysis/STU_E544CA44/gradcam/1258c54d-bf97-4e48-ba87-978f7fd06edb.png?response-content-disposition=inline&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQCGTIJ7PD6YXRNUK%2F20250911%2Feu-west-3%2Fs3%2Faws4_request&X-Amz-Date=20250911T105020Z&X-Amz-Expires=604000&X-Amz-SignedHeaders=host&X-Amz-Signature=a24ace92a713b0eb6a86661794d1208e4ec7840ee63b7afe8790f353ecf48f80",
+        "key": "full-analysis/STU_E544CA44/gradcam/1258c54d-bf97-4e48-ba87-978f7fd06edb.png"
+      },
+      "Fracture": {
+        "uploaded": true,
+        "filename": "gradcam_Fracture_a891ed.png",
+        "size_bytes": 718492,
+        "url": "https://prodelo.s3.amazonaws.com/full-analysis/STU_E544CA44/gradcam/bb90c088-fe28-4807-a7c7-26843793c995.png?response-content-disposition=inline&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQCGTIJ7PD6YXRNUK%2F20250911%2Feu-west-3%2Fs3%2Faws4_request&X-Amz-Date=20250911T105021Z&X-Amz-Expires=604000&X-Amz-SignedHeaders=host&X-Amz-Signature=3a1c44d1c7125c5227528f598f743ef20f00079543017ebf20a4765a1a3f7885",
+        "key": "full-analysis/STU_E544CA44/gradcam/bb90c088-fe28-4807-a7c7-26843793c995.png"
+      },
+      "Lung Opacity": {
+        "uploaded": true,
+        "filename": "gradcam_Lung_Opacity_2e8a99.png",
+        "size_bytes": 704477,
+        "url": "https://prodelo.s3.amazonaws.com/full-analysis/STU_E544CA44/gradcam/18bb5bca-6616-4678-bba8-1729a301b7d3.png?response-content-disposition=inline&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQCGTIJ7PD6YXRNUK%2F20250911%2Feu-west-3%2Fs3%2Faws4_request&X-Amz-Date=20250911T105022Z&X-Amz-Expires=604000&X-Amz-SignedHeaders=host&X-Amz-Signature=c2fc5e166820d80859d6be657241d23ebebaa95b6f61dca5cc211d3f3eb8ca7f",
+        "key": "full-analysis/STU_E544CA44/gradcam/18bb5bca-6616-4678-bba8-1729a301b7d3.png"
+      },
+      "Enlarged Cardiomediastinum": {
+        "uploaded": true,
+        "filename": "gradcam_Enlarged_Cardiomediastinum_192a8a.png",
+        "size_bytes": 684605,
+        "url": "https://prodelo.s3.amazonaws.com/full-analysis/STU_E544CA44/gradcam/cb8d879c-fb77-461d-9a50-e67c4f346413.png?response-content-disposition=inline&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQCGTIJ7PD6YXRNUK%2F20250911%2Feu-west-3%2Fs3%2Faws4_request&X-Amz-Date=20250911T105022Z&X-Amz-Expires=604000&X-Amz-SignedHeaders=host&X-Amz-Signature=83732c0c8ecb1b1c501678e839afaf69866263847f7ef5a9d4f8269551e2f7d7",
+        "key": "full-analysis/STU_E544CA44/gradcam/cb8d879c-fb77-461d-9a50-e67c4f346413.png"
+      }
+    },
+    "processing_time": 12.623507022857666
+  },
+  "report": {
+    "clinical_impression": "AI analysis indicates multiple potential abnormalities including Cardiomegaly, Fibrosis, Infiltration. Comprehensive clinical evaluation recommended to determine primary pathology and appropriate management.",
+    "detailed_findings": [
+      {
+        "pathology": "Inter-Pathology Clinical Correlations",
+        "probability": 0.65,
+        "location": "Multiple anatomical regions",
+        "severity": "11 clinically significant correlation(s)",
+        "confidence": "moderate",
+        "description": "URGENT: 5 high-priority pathology correlation(s) identified requiring immediate clinical attention: • Congestive heart failure spectrum: High - suggests decompensated heart failure requiring urgent management • Multifocal pulmonary lesions: High - concerning for malignancy (primary vs metastatic) • Obstructive atelectasis: High - suggests endobronchial obstruction by mass lesion • Secondary spontaneous pneumothorax: High - indicates underlying lung disease with higher recurrence risk • Traumatic injury pattern: High - indicates chest trauma with potential for other injuries CLINICAL PATTERNS IDENTIFIED (5 strong pattern(s)): • Cardiac decompensation pattern: Comprehensive cardiac evaluation and heart failure management indicated • Infectious/inflammatory pattern: Comprehensive infectious workup and antimicrobial therapy consideration • COPD complication pattern: COPD exacerbation management and complication assessment needed • Suspicious for malignancy pattern: Urgent oncological evaluation and tissue sampling consideration • Chest trauma pattern: Comprehensive trauma evaluation and management protocols MODERATE PRIORITY: 6 correlation(s) requiring timely evaluation: • Cor pulmonale vs primary cardiac disease with lung involvement • Cor pulmonale vs ischemic heart disease in COPD patient • Pneumonia with parapneumonic effusion vs inflammatory disease • Chronic empyema vs mesothelioma vs metastatic pleural disease • Simple vs complicated parapneumonic effusion vs empyema • Simple parapneumonic vs complicated parapneumonic vs empyema RECOMMENDATION: Immediate multidisciplinary consultation recommended given the complexity and urgency of inter-pathology correlations.",
+        "clinical_patterns": [
+          {
+            "pattern_type": "Cardiac decompensation pattern",
+            "description": "Multiple findings consistent with heart failure or cardiac dysfunction",
+            "clinical_implication": "Comprehensive cardiac evaluation and heart failure management indicated",
+            "evidence_level": "Strong"
+          },
+          {
+            "pattern_type": "Infectious/inflammatory pattern",
+            "description": "Multiple findings suggesting infectious or inflammatory pulmonary process",
+            "clinical_implication": "Comprehensive infectious workup and antimicrobial therapy consideration",
+            "evidence_level": "Strong"
+          },
+          {
+            "pattern_type": "COPD complication pattern",
+            "description": "Findings consistent with COPD and potential complications",
+            "clinical_implication": "COPD exacerbation management and complication assessment needed",
+            "evidence_level": "Strong"
+          },
+          {
+            "pattern_type": "Suspicious for malignancy pattern",
+            "description": "Multiple findings raising concern for malignant process",
+            "clinical_implication": "Urgent oncological evaluation and tissue sampling consideration",
+            "evidence_level": "Strong"
+          },
+          {
+            "pattern_type": "Chest trauma pattern",
+            "description": "Multiple findings consistent with thoracic trauma",
+            "clinical_implication": "Comprehensive trauma evaluation and management protocols",
+            "evidence_level": "Strong"
+          }
+        ],
+        "urgency_level": "moderate-high",
+        "ai_correlation": "Multi-pathology correlation analysis",
+        "clinical_reference": "Evidence-based inter-pathology relationships"
+      },
+      {
+        "pathology": "Cardiomegaly",
+        "probability": 0.6477869153022766,
+        "location": "enlarged cardiac silhouette and mediastinum",
+        "severity": "Moderate to high probability with notable activation",
+        "confidence": "moderate",
+        "description": "AI multi-modal analysis detected cardiomegaly with 64.8% classification confidence. GradCAM analysis reveals very high intensity activation (max: 0.999) covering 6.7% of the region of interest. Distribution pattern: focal with primary focus in central region.",
+        "anatomical_details": {
+          "Heart": 2.6,
+          "Mediastinum": 1.3,
+          "Aorta": 0.3,
+          "Facies Diaphragmatica": 5.4,
+          "Left Lung": 4.1,
+          "Right Lung": 4,
+          "Left Hilus Pulmonis": 0.3,
+          "Right Hilus Pulmonis": 0.4
+        },
+        "gradcam_metrics": {
+          "max_activation": 0.9991096258163452,
+          "mean_activation": 0.12766727805137634,
+          "activation_coverage": 0.0667266845703125,
+          "intensity_level": "Very High",
+          "focal_points": "Multiple distributed foci",
+          "activation_quality": "Strong"
+        },
+        "spatial_distribution": {
+          "primary_quadrant": "Central",
+          "pattern": "Focal",
+          "secondary_areas": "None",
+          "activation_intensity": "High"
+        },
+        "differential": "Probable cardiomegaly vs pericardial effusion vs prominent cardiac silhouette due to technique. Consider heart failure, hypertensive heart disease, or valvular pathology. Moderate confidence finding warrants timely clinical evaluation.",
+        "follow_up": "Echocardiography within 1-2 weeks. Cardiology evaluation recommended. Assess for symptoms of heart failure. Consider stress testing or coronary evaluation based on clinical context. Moderate AI confidence suggests clinical correlation is particularly important for management decisions.",
+        "ai_correlation": "Multi-modal AI confidence: 64.8%",
+        "clinical_reference": "AI-based comprehensive analysis",
+        "pathology_score": 0.6237597987651824,
+        "anatomical_correlation": {
+          "Heart": {
+            "coverage": 2.6,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Mediastinum": {
+            "coverage": 1.3,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Aorta": {
+            "coverage": 0.3,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Facies Diaphragmatica": {
+            "coverage": 5.4,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Left Lung": {
+            "coverage": 4.1,
+            "relevance": "moderate",
+            "anatomical_significance": "Secondary involvement or related structure",
+            "coverage_quality": "adequate"
+          },
+          "Right Lung": {
+            "coverage": 4,
+            "relevance": "moderate",
+            "anatomical_significance": "Secondary involvement or related structure",
+            "coverage_quality": "adequate"
+          },
+          "Left Hilus Pulmonis": {
+            "coverage": 0.3,
+            "relevance": "moderate",
+            "anatomical_significance": "Secondary involvement or related structure",
+            "coverage_quality": "adequate"
+          },
+          "Right Hilus Pulmonis": {
+            "coverage": 0.4,
+            "relevance": "moderate",
+            "anatomical_significance": "Secondary involvement or related structure",
+            "coverage_quality": "adequate"
+          },
+          "clinical_context": {
+            "radiological_correlation": "Cardiothoracic ratio >0.5 on PA chest X-ray indicates cardiac enlargement",
+            "anatomical_pattern": "Diffuse/multifocal involvement pattern",
+            "diagnostic_confidence": "moderate",
+            "evidence_based_correlations": {
+              "radiological_pattern": "Cardiothoracic ratio >0.5 on PA radiograph, cardiac silhouette enlargement",
+              "pathophysiology": "Ventricular dilation, wall thickening, or pericardial effusion",
+              "imaging_pearls": "Boot-shaped heart in tetralogy; snowman sign in TAPVR; Figure-3 sign in coarctation",
+              "differential_imaging": "AP films may overestimate heart size; lateral view helps assess LA enlargement",
+              "sources": "AHA/ACC Guidelines, ESC Guidelines, Radiopaedia.org - Cardiac enlargement"
+            },
+            "clinical_significance": "High significance - comprehensive cardiac evaluation required Moderate anatomical correlation - clinical judgment important."
+          }
+        },
+        "inter_pathology_correlations": {
+          "has_correlations": true,
+          "correlation_count": 3,
+          "correlation_details": [
+            {
+              "correlated_pathology": "Fibrosis",
+              "relationship_type": "Pulmonary hypertension secondary to lung disease",
+              "clinical_significance": "High - suggests advanced fibrotic disease with cardiac involvement",
+              "urgency_level": "moderate-high",
+              "combined_confidence": 0.6400009095668793
+            },
+            {
+              "correlated_pathology": "Emphysema",
+              "relationship_type": "COPD with cardiac involvement",
+              "clinical_significance": "Moderate-high - suggests cor pulmonale or concurrent cardiac disease",
+              "urgency_level": "moderate",
+              "combined_confidence": 0.6354961097240448
+            },
+            {
+              "correlated_pathology": "Edema",
+              "relationship_type": "Congestive heart failure spectrum",
+              "clinical_significance": "High - suggests decompensated heart failure requiring urgent management",
+              "urgency_level": "high",
+              "combined_confidence": 0.5977326035499573
+            }
+          ]
+        }
+      },
+      {
+        "pathology": "Fibrosis",
+        "probability": 0.6322149038314819,
+        "location": "bilateral lung bases with reticular opacities",
+        "severity": "Moderate to high probability with notable activation",
+        "confidence": "moderate",
+        "description": "AI multi-modal analysis detected fibrosis with 63.2% classification confidence. GradCAM analysis reveals very high intensity activation (max: 0.999) covering 15.3% of the region of interest. Distribution pattern: focal with primary focus in central region.",
+        "anatomical_details": {
+          "Left Lung": 4.1,
+          "Right Lung": 4,
+          "Left Hilus Pulmonis": 0.3,
+          "Right Hilus Pulmonis": 0.4,
+          "Mediastinum": 1.3,
+          "Facies Diaphragmatica": 5.4,
+          "Heart": 2.6
+        },
+        "gradcam_metrics": {
+          "max_activation": 0.9989822506904602,
+          "mean_activation": 0.20038092136383057,
+          "activation_coverage": 0.15269756317138672,
+          "intensity_level": "Very High",
+          "focal_points": "Multiple distributed foci",
+          "activation_quality": "Strong"
+        },
+        "spatial_distribution": {
+          "primary_quadrant": "Central",
+          "pattern": "Focal",
+          "secondary_areas": "None",
+          "activation_intensity": "High"
+        },
+        "differential": "Probable fibrotic changes vs chronic inflammation vs post-infectious changes. Consider high-resolution CT for pattern characterization and distribution. Moderate confidence finding warrants timely clinical evaluation.",
+        "follow_up": "Pulmonology referral within 2-4 weeks. HRCT chest and PFTs. Consider antifibrotic therapy if idiopathic pulmonary fibrosis diagnosed. Serial monitoring of lung function. Moderate AI confidence suggests clinical correlation is particularly important for management decisions.",
+        "ai_correlation": "Multi-modal AI confidence: 63.2%",
+        "clinical_reference": "AI-based comprehensive analysis",
+        "pathology_score": 0.6161075222492218,
+        "anatomical_correlation": {
+          "Left Lung": {
+            "coverage": 4.1,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Right Lung": {
+            "coverage": 4,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Left Hilus Pulmonis": {
+            "coverage": 0.3,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Right Hilus Pulmonis": {
+            "coverage": 0.4,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Mediastinum": {
+            "coverage": 1.3,
+            "relevance": "moderate",
+            "anatomical_significance": "Secondary involvement or related structure",
+            "coverage_quality": "adequate"
+          },
+          "Facies Diaphragmatica": {
+            "coverage": 5.4,
+            "relevance": "moderate",
+            "anatomical_significance": "Secondary involvement or related structure",
+            "coverage_quality": "adequate"
+          },
+          "Heart": {
+            "coverage": 2.6,
+            "relevance": "moderate",
+            "anatomical_significance": "Secondary involvement or related structure",
+            "coverage_quality": "adequate"
+          },
+          "clinical_context": {
+            "radiological_correlation": "Reticular pattern, honeycombing, traction bronchiectasis, volume loss",
+            "anatomical_pattern": "Diffuse/multifocal involvement pattern",
+            "diagnostic_confidence": "moderate",
+            "evidence_based_correlations": {
+              "radiological_pattern": "Reticular opacities, honeycombing, traction bronchiectasis, volume loss",
+              "pathophysiology": "Progressive scarring and architectural distortion of lung parenchyma",
+              "imaging_pearls": "UIP pattern shows subpleural, basal predominance; NSIP more symmetric",
+              "differential_imaging": "HRCT essential for pattern recognition and disease monitoring",
+              "sources": "ATS/ERS/JRS/ALAT IPF Guidelines, Fleischner Society, NCBI StatPearls - Pulmonary fibrosis"
+            },
+            "clinical_significance": "Clinical significance depends on extent and clinical context Moderate anatomical correlation - clinical judgment important."
+          }
+        },
+        "inter_pathology_correlations": {
+          "has_correlations": true,
+          "correlation_count": 1,
+          "correlation_details": [
+            {
+              "correlated_pathology": "Cardiomegaly",
+              "relationship_type": "Pulmonary hypertension secondary to lung disease",
+              "clinical_significance": "High - suggests advanced fibrotic disease with cardiac involvement",
+              "urgency_level": "moderate-high",
+              "combined_confidence": 0.6400009095668793
+            }
+          ]
+        }
+      },
+      {
+        "pathology": "Infiltration",
+        "probability": 0.6278549432754517,
+        "location": "pulmonary parenchyma with inflammatory infiltrates",
+        "severity": "Moderate to high probability with notable activation",
+        "confidence": "moderate",
+        "description": "AI multi-modal analysis detected infiltration with 62.8% classification confidence. GradCAM analysis reveals very high intensity activation (max: 0.999) covering 32.2% of the region of interest. Distribution pattern: focal with primary focus in central region.",
+        "anatomical_details": {
+          "Left Lung": 4.1,
+          "Right Lung": 4,
+          "Left Hilus Pulmonis": 0.3,
+          "Right Hilus Pulmonis": 0.4,
+          "Mediastinum": 1.3,
+          "Facies Diaphragmatica": 5.4,
+          "Heart": 2.6
+        },
+        "gradcam_metrics": {
+          "max_activation": 0.999068021774292,
+          "mean_activation": 0.37610650062561035,
+          "activation_coverage": 0.32228660583496094,
+          "intensity_level": "Very High",
+          "focal_points": "Multiple distributed foci",
+          "activation_quality": "Strong"
+        },
+        "spatial_distribution": {
+          "primary_quadrant": "Central",
+          "pattern": "Focal",
+          "secondary_areas": "None",
+          "activation_intensity": "High"
+        },
+        "differential": "Probable infiltrates vs atypical pneumonia vs early ARDS vs drug-induced pneumonitis. Consider clinical context and timeline. Moderate confidence finding warrants timely clinical evaluation.",
+        "follow_up": "Clinical assessment for infectious vs inflammatory cause. Laboratory studies and targeted therapy. Follow-up imaging to monitor response. Moderate AI confidence suggests clinical correlation is particularly important for management decisions.",
+        "ai_correlation": "Multi-modal AI confidence: 62.8%",
+        "clinical_reference": "AI-based comprehensive analysis",
+        "pathology_score": 0.6142924513816833,
+        "anatomical_correlation": {
+          "Left Lung": {
+            "coverage": 4.1,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Right Lung": {
+            "coverage": 4,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Left Hilus Pulmonis": {
+            "coverage": 0.3,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Right Hilus Pulmonis": {
+            "coverage": 0.4,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Mediastinum": {
+            "coverage": 1.3,
+            "relevance": "moderate",
+            "anatomical_significance": "Secondary involvement or related structure",
+            "coverage_quality": "adequate"
+          },
+          "Facies Diaphragmatica": {
+            "coverage": 5.4,
+            "relevance": "moderate",
+            "anatomical_significance": "Secondary involvement or related structure",
+            "coverage_quality": "adequate"
+          },
+          "Heart": {
+            "coverage": 2.6,
+            "relevance": "moderate",
+            "anatomical_significance": "Secondary involvement or related structure",
+            "coverage_quality": "adequate"
+          },
+          "clinical_context": {
+            "radiological_correlation": "Patchy or diffuse opacities, may be inflammatory or infectious",
+            "anatomical_pattern": "Diffuse/multifocal involvement pattern",
+            "diagnostic_confidence": "moderate",
+            "evidence_based_correlations": {
+              "radiological_pattern": "Patchy or diffuse opacities, may be unilateral or bilateral",
+              "pathophysiology": "Inflammatory or infectious process involving interstitium and/or alveoli",
+              "imaging_pearls": "Distribution pattern helps differentiate causes: perihilar vs peripheral",
+              "differential_imaging": "Acute vs chronic changes; consider infectious, inflammatory, or neoplastic",
+              "sources": "NCBI StatPearls - Pulmonary infiltrates, ACR Guidelines, Infectious Disease Guidelines"
+            },
+            "clinical_significance": "Clinical significance depends on extent and clinical context Moderate anatomical correlation - clinical judgment important."
+          }
+        },
+        "inter_pathology_correlations": {
+          "has_correlations": true,
+          "correlation_count": 1,
+          "correlation_details": [
+            {
+              "correlated_pathology": "Effusion",
+              "relationship_type": "Inflammatory process with pleural involvement",
+              "clinical_significance": "Moderate - suggests more extensive inflammatory/infectious process",
+              "urgency_level": "moderate",
+              "combined_confidence": 0.612456738948822
+            }
+          ]
+        }
+      },
+      {
+        "pathology": "Pleural_Thickening",
+        "probability": 0.62497878074646,
+        "location": "pleural surfaces with thickened pleura",
+        "severity": "Moderate to high probability with notable activation",
+        "confidence": "moderate",
+        "description": "AI multi-modal analysis detected pleural_thickening with 62.5% classification confidence. GradCAM analysis reveals very high intensity activation (max: 1.000) covering 13.0% of the region of interest. Distribution pattern: focal with primary focus in central region.",
+        "anatomical_details": {
+          "Left Lung": 4.1,
+          "Right Lung": 4,
+          "Facies Diaphragmatica": 5.4,
+          "Mediastinum": 1.3,
+          "Left Hilus Pulmonis": 0.3,
+          "Right Hilus Pulmonis": 0.4,
+          "Heart": 2.6
+        },
+        "gradcam_metrics": {
+          "max_activation": 0.9996858835220337,
+          "mean_activation": 0.25838449597358704,
+          "activation_coverage": 0.13048267364501953,
+          "intensity_level": "Very High",
+          "focal_points": "Multiple distributed foci",
+          "activation_quality": "Strong"
+        },
+        "spatial_distribution": {
+          "primary_quadrant": "Central",
+          "pattern": "Focal",
+          "secondary_areas": "None",
+          "activation_intensity": "High"
+        },
+        "differential": "Probable pleural thickening vs loculated effusion vs pleural mass. Consider occupational exposure history and inflammatory markers. Moderate confidence finding warrants timely clinical evaluation.",
+        "follow_up": "Chest CT for detailed evaluation. Assess occupational/environmental exposure history. Monitor with serial imaging. Consider inflammatory markers. Moderate AI confidence suggests clinical correlation is particularly important for management decisions.",
+        "ai_correlation": "Multi-modal AI confidence: 62.5%",
+        "clinical_reference": "AI-based comprehensive analysis",
+        "pathology_score": 0.6126561207771302,
+        "anatomical_correlation": {
+          "Left Lung": {
+            "coverage": 4.1,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Right Lung": {
+            "coverage": 4,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Facies Diaphragmatica": {
+            "coverage": 5.4,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Mediastinum": {
+            "coverage": 1.3,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Left Hilus Pulmonis": {
+            "coverage": 0.3,
+            "relevance": "moderate",
+            "anatomical_significance": "Secondary involvement or related structure",
+            "coverage_quality": "adequate"
+          },
+          "Right Hilus Pulmonis": {
+            "coverage": 0.4,
+            "relevance": "moderate",
+            "anatomical_significance": "Secondary involvement or related structure",
+            "coverage_quality": "adequate"
+          },
+          "Heart": {
+            "coverage": 2.6,
+            "relevance": "moderate",
+            "anatomical_significance": "Secondary involvement or related structure",
+            "coverage_quality": "adequate"
+          },
+          "clinical_context": {
+            "radiological_correlation": "Thickened pleural surfaces, may be inflammatory, infectious, or asbestos-related",
+            "anatomical_pattern": "Diffuse/multifocal involvement pattern",
+            "diagnostic_confidence": "moderate",
+            "evidence_based_correlations": {
+              "radiological_pattern": "Thickened pleural surfaces, may be smooth or irregular, unilateral or bilateral",
+              "pathophysiology": "Fibrotic response to inflammation, infection, or malignancy",
+              "imaging_pearls": "Smooth thickening suggests benign cause; irregular suggests malignancy",
+              "differential_imaging": "CT helps differentiate from loculated effusion or pleural mass",
+              "sources": "BTS Pleural Guidelines, Radiopaedia.org - Pleural thickening, Occupational Medicine"
+            },
+            "clinical_significance": "Clinical significance depends on extent and clinical context Moderate anatomical correlation - clinical judgment important."
+          }
+        },
+        "inter_pathology_correlations": {
+          "has_correlations": true,
+          "correlation_count": 1,
+          "correlation_details": [
+            {
+              "correlated_pathology": "Effusion",
+              "relationship_type": "Chronic pleural disease",
+              "clinical_significance": "Moderate-high - suggests chronic inflammatory or malignant process",
+              "urgency_level": "moderate-high",
+              "combined_confidence": 0.6110186576843262
+            }
+          ]
+        }
+      },
+      {
+        "pathology": "Nodule",
+        "probability": 0.6245392560958862,
+        "location": "discrete pulmonary nodular lesions",
+        "severity": "Moderate to high probability with notable activation",
+        "confidence": "moderate",
+        "description": "AI multi-modal analysis detected nodule with 62.5% classification confidence. GradCAM analysis reveals very high intensity activation (max: 1.000) covering 9.2% of the region of interest. Distribution pattern: focal with primary focus in central region.",
+        "anatomical_details": {
+          "Left Lung": 4.1,
+          "Right Lung": 4,
+          "Left Hilus Pulmonis": 0.3,
+          "Right Hilus Pulmonis": 0.4,
+          "Mediastinum": 1.3,
+          "Facies Diaphragmatica": 5.4,
+          "Heart": 2.6
+        },
+        "gradcam_metrics": {
+          "max_activation": 0.9999209046363831,
+          "mean_activation": 0.22271670401096344,
+          "activation_coverage": 0.09199714660644531,
+          "intensity_level": "Very High",
+          "focal_points": "Multiple distributed foci",
+          "activation_quality": "Strong"
+        },
+        "spatial_distribution": {
+          "primary_quadrant": "Central",
+          "pattern": "Focal",
+          "secondary_areas": "None",
+          "activation_intensity": "High"
+        },
+        "differential": "Probable pulmonary nodule vs prominent vessel vs artifact. Assess characteristics: size, margins, calcification. Consider prior imaging for stability. Moderate confidence finding warrants timely clinical evaluation.",
+        "follow_up": "Follow Fleischner Society guidelines based on nodule size and risk factors. CT surveillance at appropriate intervals (3-12 months depending on size and characteristics). Smoking cessation counseling. Moderate AI confidence suggests clinical correlation is particularly important for management decisions.",
+        "ai_correlation": "Multi-modal AI confidence: 62.5%",
+        "clinical_reference": "AI-based comprehensive analysis",
+        "pathology_score": 0.6124298937320709,
+        "anatomical_correlation": {
+          "Left Lung": {
+            "coverage": 4.1,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Right Lung": {
+            "coverage": 4,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Left Hilus Pulmonis": {
+            "coverage": 0.3,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Right Hilus Pulmonis": {
+            "coverage": 0.4,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Mediastinum": {
+            "coverage": 1.3,
+            "relevance": "moderate",
+            "anatomical_significance": "Secondary involvement or related structure",
+            "coverage_quality": "adequate"
+          },
+          "Facies Diaphragmatica": {
+            "coverage": 5.4,
+            "relevance": "moderate",
+            "anatomical_significance": "Secondary involvement or related structure",
+            "coverage_quality": "adequate"
+          },
+          "Heart": {
+            "coverage": 2.6,
+            "relevance": "moderate",
+            "anatomical_significance": "Secondary involvement or related structure",
+            "coverage_quality": "adequate"
+          },
+          "clinical_context": {
+            "radiological_correlation": "Well-defined round opacity <3cm, assess size, margins, calcification, cavitation",
+            "anatomical_pattern": "Diffuse/multifocal involvement pattern",
+            "diagnostic_confidence": "moderate",
+            "evidence_based_correlations": {
+              "radiological_pattern": "Round opacity <3cm, may have spiculated or smooth margins",
+              "pathophysiology": "Localized tissue proliferation, inflammatory, infectious, or neoplastic",
+              "imaging_pearls": "Spiculated margins concerning for malignancy; calcification patterns help diagnosis",
+              "differential_imaging": "CT better characterizes internal architecture and growth patterns",
+              "sources": "Fleischner Society Guidelines, NCCN Guidelines, Radiopaedia.org - Pulmonary nodules"
+            },
+            "clinical_significance": "Clinical significance depends on extent and clinical context Moderate anatomical correlation - clinical judgment important."
+          }
+        },
+        "inter_pathology_correlations": {
+          "has_correlations": true,
+          "correlation_count": 1,
+          "correlation_details": [
+            {
+              "correlated_pathology": "Mass",
+              "relationship_type": "Multifocal pulmonary lesions",
+              "clinical_significance": "High - concerning for malignancy (primary vs metastatic)",
+              "urgency_level": "high",
+              "combined_confidence": 0.61477330327034
+            }
+          ]
+        }
+      },
+      {
+        "pathology": "Atelectasis",
+        "probability": 0.6237590909004211,
+        "location": "collapsed lung regions with volume loss",
+        "severity": "Moderate to high probability with notable activation",
+        "confidence": "moderate",
+        "description": "AI multi-modal analysis detected atelectasis with 62.4% classification confidence. GradCAM analysis reveals very high intensity activation (max: 1.000) covering 17.3% of the region of interest. Distribution pattern: focal with primary focus in central region.",
+        "anatomical_details": {
+          "Left Lung": 4.1,
+          "Right Lung": 4,
+          "Left Hilus Pulmonis": 0.3,
+          "Right Hilus Pulmonis": 0.4,
+          "Mediastinum": 1.3,
+          "Facies Diaphragmatica": 5.4,
+          "Heart": 2.6
+        },
+        "gradcam_metrics": {
+          "max_activation": 0.9997416734695435,
+          "mean_activation": 0.21723315119743347,
+          "activation_coverage": 0.1731109619140625,
+          "intensity_level": "Very High",
+          "focal_points": "Multiple distributed foci",
+          "activation_quality": "Strong"
+        },
+        "spatial_distribution": {
+          "primary_quadrant": "Central",
+          "pattern": "Focal",
+          "secondary_areas": "None",
+          "activation_intensity": "High"
+        },
+        "differential": "Atelectasis vs consolidation vs pleural disease. Consider post-operative atelectasis, mucus plugging, or endobronchial lesion. Bronchoscopy may be indicated. Moderate confidence finding warrants timely clinical evaluation.",
+        "follow_up": "Incentive spirometry and chest physiotherapy. Follow-up CXR in 2-4 weeks. Consider bronchoscopy if persistent or recurrent. Assess for underlying causes (mucus plugging, mass). Moderate AI confidence suggests clinical correlation is particularly important for management decisions.",
+        "ai_correlation": "Multi-modal AI confidence: 62.4%",
+        "clinical_reference": "AI-based comprehensive analysis",
+        "pathology_score": 0.6121482694149017,
+        "anatomical_correlation": {
+          "Left Lung": {
+            "coverage": 4.1,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Right Lung": {
+            "coverage": 4,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Left Hilus Pulmonis": {
+            "coverage": 0.3,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Right Hilus Pulmonis": {
+            "coverage": 0.4,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Mediastinum": {
+            "coverage": 1.3,
+            "relevance": "moderate",
+            "anatomical_significance": "Secondary involvement or related structure",
+            "coverage_quality": "adequate"
+          },
+          "Facies Diaphragmatica": {
+            "coverage": 5.4,
+            "relevance": "moderate",
+            "anatomical_significance": "Secondary involvement or related structure",
+            "coverage_quality": "adequate"
+          },
+          "Heart": {
+            "coverage": 2.6,
+            "relevance": "moderate",
+            "anatomical_significance": "Secondary involvement or related structure",
+            "coverage_quality": "adequate"
+          },
+          "clinical_context": {
+            "radiological_correlation": "Volume loss with mediastinal shift toward affected side, silhouette sign positive",
+            "anatomical_pattern": "Diffuse/multifocal involvement pattern",
+            "diagnostic_confidence": "moderate",
+            "evidence_based_correlations": {
+              "radiological_pattern": "Volume loss with mediastinal shift, elevated hemidiaphragm, linear opacities",
+              "pathophysiology": "Alveolar collapse due to obstruction, compression, or surfactant deficiency",
+              "imaging_pearls": "Direct signs: displaced fissures; Indirect signs: compensatory hyperinflation",
+              "differential_imaging": "Plate atelectasis appears as linear bands; round atelectasis shows comet tail sign",
+              "sources": "The Radiology Assistant - Atelectasis, NCBI StatPearls, Radiopaedia.org"
+            },
+            "clinical_significance": "Clinical significance depends on extent and clinical context Moderate anatomical correlation - clinical judgment important."
+          }
+        },
+        "inter_pathology_correlations": {
+          "has_correlations": true,
+          "correlation_count": 1,
+          "correlation_details": [
+            {
+              "correlated_pathology": "Mass",
+              "relationship_type": "Obstructive atelectasis",
+              "clinical_significance": "High - suggests endobronchial obstruction by mass lesion",
+              "urgency_level": "high",
+              "combined_confidence": 0.6143832206726074
+            }
+          ]
+        }
+      },
+      {
+        "pathology": "Emphysema",
+        "probability": 0.623205304145813,
+        "location": "hyperinflated lung fields with bullous changes",
+        "severity": "Moderate to high probability with notable activation",
+        "confidence": "moderate",
+        "description": "AI multi-modal analysis detected emphysema with 62.3% classification confidence. GradCAM analysis reveals very high intensity activation (max: 1.000) covering 2.6% of the region of interest. Distribution pattern: focal with primary focus in central region.",
+        "anatomical_details": {
+          "Left Lung": 4.1,
+          "Right Lung": 4,
+          "Facies Diaphragmatica": 5.4,
+          "Mediastinum": 1.3,
+          "Left Hilus Pulmonis": 0.3,
+          "Right Hilus Pulmonis": 0.4,
+          "Heart": 2.6
+        },
+        "gradcam_metrics": {
+          "max_activation": 0.9996880888938904,
+          "mean_activation": 0.1181250736117363,
+          "activation_coverage": 0.025803565979003906,
+          "intensity_level": "Very High",
+          "focal_points": "Multiple distributed foci",
+          "activation_quality": "Strong"
+        },
+        "spatial_distribution": {
+          "primary_quadrant": "Central",
+          "pattern": "Focal",
+          "secondary_areas": "None",
+          "activation_intensity": "High"
+        },
+        "differential": "Probable emphysema vs chronic bronchitis vs asthma with hyperinflation. Consider COPD phenotyping and pulmonary function testing. Moderate confidence finding warrants timely clinical evaluation.",
+        "follow_up": "Pulmonology consultation. Complete pulmonary function testing. Optimize bronchodilator therapy. Vaccination (influenza, pneumococcal). Pulmonary rehabilitation. Moderate AI confidence suggests clinical correlation is particularly important for management decisions.",
+        "ai_correlation": "Multi-modal AI confidence: 62.3%",
+        "clinical_reference": "AI-based comprehensive analysis",
+        "pathology_score": 0.6115606858730315,
+        "anatomical_correlation": {
+          "Left Lung": {
+            "coverage": 4.1,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Right Lung": {
+            "coverage": 4,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Facies Diaphragmatica": {
+            "coverage": 5.4,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Mediastinum": {
+            "coverage": 1.3,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Left Hilus Pulmonis": {
+            "coverage": 0.3,
+            "relevance": "moderate",
+            "anatomical_significance": "Secondary involvement or related structure",
+            "coverage_quality": "adequate"
+          },
+          "Right Hilus Pulmonis": {
+            "coverage": 0.4,
+            "relevance": "moderate",
+            "anatomical_significance": "Secondary involvement or related structure",
+            "coverage_quality": "adequate"
+          },
+          "Heart": {
+            "coverage": 2.6,
+            "relevance": "moderate",
+            "anatomical_significance": "Secondary involvement or related structure",
+            "coverage_quality": "adequate"
+          },
+          "clinical_context": {
+            "radiological_correlation": "Hyperinflation, flattened diaphragm, increased AP diameter",
+            "anatomical_pattern": "Diffuse/multifocal involvement pattern",
+            "diagnostic_confidence": "moderate",
+            "evidence_based_correlations": {
+              "radiological_pattern": "Hyperinflation, flattened diaphragm, increased retrosternal space, bullae",
+              "pathophysiology": "Destruction of alveolar walls leading to airspace enlargement and air trapping",
+              "imaging_pearls": "Barrel chest deformity, >6 anterior ribs visible, increased AP diameter",
+              "differential_imaging": "Centrilobular vs panlobular vs paraseptal patterns on CT",
+              "sources": "GOLD COPD Guidelines, ATS/ERS Statement, The Radiology Assistant - COPD"
+            },
+            "clinical_significance": "Clinical significance depends on extent and clinical context Moderate anatomical correlation - clinical judgment important."
+          }
+        },
+        "inter_pathology_correlations": {
+          "has_correlations": true,
+          "correlation_count": 2,
+          "correlation_details": [
+            {
+              "correlated_pathology": "Cardiomegaly",
+              "relationship_type": "COPD with cardiac involvement",
+              "clinical_significance": "Moderate-high - suggests cor pulmonale or concurrent cardiac disease",
+              "urgency_level": "moderate",
+              "combined_confidence": 0.6354961097240448
+            },
+            {
+              "correlated_pathology": "Pneumothorax",
+              "relationship_type": "Secondary spontaneous pneumothorax",
+              "clinical_significance": "High - indicates underlying lung disease with higher recurrence risk",
+              "urgency_level": "high",
+              "combined_confidence": 0.6007896959781647
+            }
+          ]
+        }
+      },
+      {
+        "pathology": "Enlarged Cardiomediastinum",
+        "probability": 0.6069396138191223,
+        "location": "widened mediastinal structures",
+        "severity": "Moderate to high probability with notable activation",
+        "confidence": "moderate",
+        "description": "AI multi-modal analysis detected enlarged cardiomediastinum with 60.7% classification confidence. GradCAM analysis reveals very high intensity activation (max: 1.000) covering 8.0% of the region of interest. Distribution pattern: focal with primary focus in central region.",
+        "anatomical_details": {
+          "Heart": 2.6,
+          "Mediastinum": 1.3,
+          "Aorta": 0.3,
+          "Weasand": 0.8,
+          "Left Lung": 4.1,
+          "Right Lung": 4,
+          "Left Hilus Pulmonis": 0.3,
+          "Right Hilus Pulmonis": 0.4
+        },
+        "gradcam_metrics": {
+          "max_activation": 0.9999998807907104,
+          "mean_activation": 0.12321305274963379,
+          "activation_coverage": 0.07970619201660156,
+          "intensity_level": "Very High",
+          "focal_points": "Multiple distributed foci",
+          "activation_quality": "Strong"
+        },
+        "spatial_distribution": {
+          "primary_quadrant": "Central",
+          "pattern": "Focal",
+          "secondary_areas": "None",
+          "activation_intensity": "High"
+        },
+        "differential": "Probable mediastinal enlargement vs technique factors vs overlying structures. Consider CT angiography for vascular assessment. Moderate confidence finding warrants timely clinical evaluation.",
+        "follow_up": "Contrast-enhanced CT chest for detailed evaluation. Echocardiography for cardiac assessment. Appropriate specialist consultation based on findings. Moderate AI confidence suggests clinical correlation is particularly important for management decisions.",
+        "ai_correlation": "Multi-modal AI confidence: 60.7%",
+        "clinical_reference": "AI-based comprehensive analysis",
+        "pathology_score": 0.6036291835308074,
+        "anatomical_correlation": {
+          "Heart": {
+            "coverage": 2.6,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Mediastinum": {
+            "coverage": 1.3,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Aorta": {
+            "coverage": 0.3,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Weasand": {
+            "coverage": 0.8,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Left Lung": {
+            "coverage": 4.1,
+            "relevance": "moderate",
+            "anatomical_significance": "Secondary involvement or related structure",
+            "coverage_quality": "adequate"
+          },
+          "Right Lung": {
+            "coverage": 4,
+            "relevance": "moderate",
+            "anatomical_significance": "Secondary involvement or related structure",
+            "coverage_quality": "adequate"
+          },
+          "Left Hilus Pulmonis": {
+            "coverage": 0.3,
+            "relevance": "moderate",
+            "anatomical_significance": "Secondary involvement or related structure",
+            "coverage_quality": "adequate"
+          },
+          "Right Hilus Pulmonis": {
+            "coverage": 0.4,
+            "relevance": "moderate",
+            "anatomical_significance": "Secondary involvement or related structure",
+            "coverage_quality": "adequate"
+          },
+          "clinical_context": {
+            "radiological_correlation": "Widened mediastinum >8cm on PA CXR, assess for vascular, cardiac, or mass lesions",
+            "anatomical_pattern": "Diffuse/multifocal involvement pattern",
+            "diagnostic_confidence": "moderate",
+            "evidence_based_correlations": {
+              "radiological_pattern": "Widened mediastinum >8cm on PA chest X-ray",
+              "pathophysiology": "Vascular dilation, cardiac enlargement, or mass lesions",
+              "imaging_pearls": "Assess for aortic silhouette, cardiac borders, and mass effect",
+              "differential_imaging": "CT angiography essential for vascular assessment; contrast helps characterize masses",
+              "sources": "ACR Appropriateness Criteria, Cardiothoracic Surgery Guidelines, Emergency Radiology"
+            },
+            "clinical_significance": "Clinical significance depends on extent and clinical context Moderate anatomical correlation - clinical judgment important."
+          }
+        },
+        "inter_pathology_correlations": {
+          "has_correlations": false,
+          "correlation_count": 0,
+          "correlation_details": []
+        }
+      },
+      {
+        "pathology": "Mass",
+        "probability": 0.6050073504447937,
+        "location": "large pulmonary mass lesions",
+        "severity": "Moderate to high probability with notable activation",
+        "confidence": "moderate",
+        "description": "AI multi-modal analysis detected mass with 60.5% classification confidence. GradCAM analysis reveals very high intensity activation (max: 1.000) covering 8.0% of the region of interest. Distribution pattern: focal with primary focus in central region.",
+        "anatomical_details": {
+          "Left Lung": 4.1,
+          "Right Lung": 4,
+          "Mediastinum": 1.3,
+          "Left Hilus Pulmonis": 0.3,
+          "Right Hilus Pulmonis": 0.4,
+          "Heart": 2.6,
+          "Facies Diaphragmatica": 5.4,
+          "Aorta": 0.3
+        },
+        "gradcam_metrics": {
+          "max_activation": 0.9996431469917297,
+          "mean_activation": 0.2091646045446396,
+          "activation_coverage": 0.08041572570800781,
+          "intensity_level": "Very High",
+          "focal_points": "Multiple distributed foci",
+          "activation_quality": "Strong"
+        },
+        "spatial_distribution": {
+          "primary_quadrant": "Central",
+          "pattern": "Focal",
+          "secondary_areas": "None",
+          "activation_intensity": "High"
+        },
+        "differential": "Probable mass lesion vs large consolidation vs atelectasis with mass effect. Consider malignancy, infection (abscess), or vascular causes. Moderate confidence finding warrants timely clinical evaluation.",
+        "follow_up": "Prompt evaluation with contrast-enhanced CT. Consider PET scan for characterization. Tissue sampling for diagnosis. Refer to thoracic oncology. Moderate AI confidence suggests clinical correlation is particularly important for management decisions.",
+        "ai_correlation": "Multi-modal AI confidence: 60.5%",
+        "clinical_reference": "AI-based comprehensive analysis",
+        "pathology_score": 0.6025574507713317,
+        "anatomical_correlation": {
+          "Left Lung": {
+            "coverage": 4.1,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Right Lung": {
+            "coverage": 4,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Mediastinum": {
+            "coverage": 1.3,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Left Hilus Pulmonis": {
+            "coverage": 0.3,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Right Hilus Pulmonis": {
+            "coverage": 0.4,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Heart": {
+            "coverage": 2.6,
+            "relevance": "moderate",
+            "anatomical_significance": "Secondary involvement or related structure",
+            "coverage_quality": "adequate"
+          },
+          "Facies Diaphragmatica": {
+            "coverage": 5.4,
+            "relevance": "moderate",
+            "anatomical_significance": "Secondary involvement or related structure",
+            "coverage_quality": "adequate"
+          },
+          "Aorta": {
+            "coverage": 0.3,
+            "relevance": "moderate",
+            "anatomical_significance": "Secondary involvement or related structure",
+            "coverage_quality": "adequate"
+          },
+          "clinical_context": {
+            "radiological_correlation": "Round or irregular opacity >3cm, assess for malignancy",
+            "anatomical_pattern": "Diffuse/multifocal involvement pattern",
+            "diagnostic_confidence": "moderate",
+            "evidence_based_correlations": {
+              "radiological_pattern": "Round or irregular opacity >3cm, may have irregular margins or cavitation",
+              "pathophysiology": "Large focal lesion, often neoplastic but may be infectious or inflammatory",
+              "imaging_pearls": "Size >3cm increases malignancy risk; cavitation may suggest infection or necrosis",
+              "differential_imaging": "CT with contrast essential for characterization; PET helpful for staging",
+              "sources": "NCCN Lung Cancer Guidelines, ACR LI-RADS, ACCP Guidelines"
+            },
+            "clinical_significance": "Clinical significance depends on extent and clinical context Moderate anatomical correlation - clinical judgment important."
+          }
+        },
+        "inter_pathology_correlations": {
+          "has_correlations": true,
+          "correlation_count": 2,
+          "correlation_details": [
+            {
+              "correlated_pathology": "Nodule",
+              "relationship_type": "Multifocal pulmonary lesions",
+              "clinical_significance": "High - concerning for malignancy (primary vs metastatic)",
+              "urgency_level": "high",
+              "combined_confidence": 0.61477330327034
+            },
+            {
+              "correlated_pathology": "Atelectasis",
+              "relationship_type": "Obstructive atelectasis",
+              "clinical_significance": "High - suggests endobronchial obstruction by mass lesion",
+              "urgency_level": "high",
+              "combined_confidence": 0.6143832206726074
+            }
+          ]
+        }
+      },
+      {
+        "pathology": "Effusion",
+        "probability": 0.5970585346221924,
+        "location": "pleural spaces and costophrenic angles",
+        "severity": "Moderate probability",
+        "confidence": "mild",
+        "description": "AI multi-modal analysis detected effusion with 59.7% classification confidence. GradCAM analysis reveals very high intensity activation (max: 1.000) covering 10.5% of the region of interest. Distribution pattern: focal with primary focus in central region.",
+        "anatomical_details": {
+          "Left Lung": 4.1,
+          "Right Lung": 4,
+          "Facies Diaphragmatica": 5.4,
+          "Heart": 2.6,
+          "Mediastinum": 1.3,
+          "Left Hilus Pulmonis": 0.3,
+          "Right Hilus Pulmonis": 0.4
+        },
+        "gradcam_metrics": {
+          "max_activation": 0.9997969269752502,
+          "mean_activation": 0.15090018510818481,
+          "activation_coverage": 0.10501480102539062,
+          "intensity_level": "Very High",
+          "focal_points": "Multiple distributed foci",
+          "activation_quality": "Strong"
+        },
+        "spatial_distribution": {
+          "primary_quadrant": "Central",
+          "pattern": "Focal",
+          "secondary_areas": "None",
+          "activation_intensity": "High"
+        },
+        "differential": "Possible small effusion vs normal variant vs technical factors. Consider clinical context and lateral decubitus views for confirmation. Low-moderate confidence finding requires clinical correlation for confirmation.",
+        "follow_up": "Thoracentesis for significant effusion. Pleural fluid analysis to distinguish transudate vs exudate. Treat underlying condition. Monitor with serial imaging. Moderate AI confidence suggests clinical correlation is particularly important for management decisions.",
+        "ai_correlation": "Multi-modal AI confidence: 59.7%",
+        "clinical_reference": "AI-based comprehensive analysis",
+        "pathology_score": 0.598678375005722,
+        "anatomical_correlation": {
+          "Left Lung": {
+            "coverage": 4.1,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Right Lung": {
+            "coverage": 4,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Facies Diaphragmatica": {
+            "coverage": 5.4,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Heart": {
+            "coverage": 2.6,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Mediastinum": {
+            "coverage": 1.3,
+            "relevance": "moderate",
+            "anatomical_significance": "Secondary involvement or related structure",
+            "coverage_quality": "adequate"
+          },
+          "Left Hilus Pulmonis": {
+            "coverage": 0.3,
+            "relevance": "moderate",
+            "anatomical_significance": "Secondary involvement or related structure",
+            "coverage_quality": "adequate"
+          },
+          "Right Hilus Pulmonis": {
+            "coverage": 0.4,
+            "relevance": "moderate",
+            "anatomical_significance": "Secondary involvement or related structure",
+            "coverage_quality": "adequate"
+          },
+          "clinical_context": {
+            "radiological_correlation": "Blunting of costophrenic angles, meniscus sign, >200mL visible on upright CXR",
+            "anatomical_pattern": "Diffuse/multifocal involvement pattern",
+            "diagnostic_confidence": "moderate",
+            "evidence_based_correlations": {
+              "radiological_pattern": "Blunting of costophrenic angles, meniscus sign, complete opacification if massive",
+              "pathophysiology": "Fluid accumulation in pleural space from increased production or decreased drainage",
+              "imaging_pearls": "Lateral decubitus films detect small effusions; loculated effusions may appear nodular",
+              "differential_imaging": "Subpulmonic effusion can mimic elevated hemidiaphragm",
+              "sources": "BTS Pleural Disease Guidelines, NCBI StatPearls, ACCP Guidelines"
+            },
+            "clinical_significance": "Clinical significance depends on extent and clinical context Moderate anatomical correlation - clinical judgment important."
+          }
+        },
+        "inter_pathology_correlations": {
+          "has_correlations": true,
+          "correlation_count": 4,
+          "correlation_details": [
+            {
+              "correlated_pathology": "Infiltration",
+              "relationship_type": "Inflammatory process with pleural involvement",
+              "clinical_significance": "Moderate - suggests more extensive inflammatory/infectious process",
+              "urgency_level": "moderate",
+              "combined_confidence": 0.612456738948822
+            },
+            {
+              "correlated_pathology": "Pleural_Thickening",
+              "relationship_type": "Chronic pleural disease",
+              "clinical_significance": "Moderate-high - suggests chronic inflammatory or malignant process",
+              "urgency_level": "moderate-high",
+              "combined_confidence": 0.6110186576843262
+            },
+            {
+              "correlated_pathology": "Consolidation",
+              "relationship_type": "Pneumonia with parapneumonic effusion",
+              "clinical_significance": "Moderate-high - may require drainage if complicated",
+              "urgency_level": "moderate-high",
+              "combined_confidence": 0.5867113769054413
+            },
+            {
+              "correlated_pathology": "Pneumonia",
+              "relationship_type": "Parapneumonic effusion",
+              "clinical_significance": "Moderate-high - may indicate complicated pneumonia or empyema",
+              "urgency_level": "moderate-high",
+              "combined_confidence": 0.5668539702892303
+            }
+          ]
+        }
+      },
+      {
+        "pathology": "Lung Opacity",
+        "probability": 0.5969744920730591,
+        "location": "pulmonary parenchyma with increased density",
+        "severity": "Moderate probability",
+        "confidence": "mild",
+        "description": "AI multi-modal analysis detected lung opacity with 59.7% classification confidence. GradCAM analysis reveals very high intensity activation (max: 1.000) covering 14.4% of the region of interest. Distribution pattern: focal with primary focus in central region.",
+        "anatomical_details": {
+          "Left Lung": 4.1,
+          "Right Lung": 4,
+          "Left Hilus Pulmonis": 0.3,
+          "Right Hilus Pulmonis": 0.4,
+          "Mediastinum": 1.3,
+          "Facies Diaphragmatica": 5.4,
+          "Heart": 2.6
+        },
+        "gradcam_metrics": {
+          "max_activation": 0.9996118545532227,
+          "mean_activation": 0.26107901334762573,
+          "activation_coverage": 0.1439504623413086,
+          "intensity_level": "Very High",
+          "focal_points": "Multiple distributed foci",
+          "activation_quality": "Strong"
+        },
+        "spatial_distribution": {
+          "primary_quadrant": "Central",
+          "pattern": "Focal",
+          "secondary_areas": "None",
+          "activation_intensity": "High"
+        },
+        "differential": "Possible opacity vs overlapping structures vs patient positioning. Additional views or advanced imaging may be needed. Low-moderate confidence finding requires clinical correlation for confirmation.",
+        "follow_up": "Additional imaging for characterization. Clinical correlation with symptoms. Targeted evaluation based on clinical context. Moderate AI confidence suggests clinical correlation is particularly important for management decisions.",
+        "ai_correlation": "Multi-modal AI confidence: 59.7%",
+        "clinical_reference": "AI-based comprehensive analysis",
+        "pathology_score": 0.598658703327179,
+        "anatomical_correlation": {
+          "Left Lung": {
+            "coverage": 4.1,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Right Lung": {
+            "coverage": 4,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Left Hilus Pulmonis": {
+            "coverage": 0.3,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Right Hilus Pulmonis": {
+            "coverage": 0.4,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Mediastinum": {
+            "coverage": 1.3,
+            "relevance": "moderate",
+            "anatomical_significance": "Secondary involvement or related structure",
+            "coverage_quality": "adequate"
+          },
+          "Facies Diaphragmatica": {
+            "coverage": 5.4,
+            "relevance": "moderate",
+            "anatomical_significance": "Secondary involvement or related structure",
+            "coverage_quality": "adequate"
+          },
+          "Heart": {
+            "coverage": 2.6,
+            "relevance": "moderate",
+            "anatomical_significance": "Secondary involvement or related structure",
+            "coverage_quality": "adequate"
+          },
+          "clinical_context": {
+            "radiological_correlation": "Non-specific increased density, requires further characterization",
+            "anatomical_pattern": "Diffuse/multifocal involvement pattern",
+            "diagnostic_confidence": "moderate",
+            "evidence_based_correlations": {
+              "radiological_pattern": "Non-specific increased density in lung parenchyma",
+              "pathophysiology": "Variable causes: inflammatory, infectious, neoplastic, or vascular",
+              "imaging_pearls": "Pattern, distribution, and clinical context help narrow differential",
+              "differential_imaging": "CT helpful for characterization; serial imaging shows temporal changes",
+              "sources": "ACR Appropriateness Criteria, RSNA RadiAiD, Basic Radiology Patterns"
+            },
+            "clinical_significance": "Clinical significance depends on extent and clinical context Moderate anatomical correlation - clinical judgment important."
+          }
+        },
+        "inter_pathology_correlations": {
+          "has_correlations": false,
+          "correlation_count": 0,
+          "correlation_details": []
+        }
+      },
+      {
+        "pathology": "Pneumothorax",
+        "probability": 0.5783740878105164,
+        "location": "pleural space with visible pleural line",
+        "severity": "Moderate probability",
+        "confidence": "mild",
+        "description": "AI multi-modal analysis detected pneumothorax with 57.8% classification confidence. GradCAM analysis reveals very high intensity activation (max: 0.999) covering 16.7% of the region of interest. Distribution pattern: focal with primary focus in central region.",
+        "anatomical_details": {
+          "Left Lung": 4.1,
+          "Right Lung": 4,
+          "Mediastinum": 1.3,
+          "Facies Diaphragmatica": 5.4,
+          "Left Clavicle": 0.5,
+          "Right Clavicle": 0.5,
+          "Left Scapula": 1.5,
+          "Right Scapula": 1.4
+        },
+        "gradcam_metrics": {
+          "max_activation": 0.9992082118988037,
+          "mean_activation": 0.2903427183628082,
+          "activation_coverage": 0.16707611083984375,
+          "intensity_level": "Very High",
+          "focal_points": "Multiple distributed foci",
+          "activation_quality": "Strong"
+        },
+        "spatial_distribution": {
+          "primary_quadrant": "Central",
+          "pattern": "Focal",
+          "secondary_areas": "None",
+          "activation_intensity": "High"
+        },
+        "differential": "Possible pneumothorax vs artifact vs normal variant. Distinguish from skin folds on supine films. Clinical correlation essential. Low-moderate confidence finding requires clinical correlation for confirmation.",
+        "follow_up": "Small pneumothorax (<20%) may be managed conservatively with oxygen therapy and observation. Repeat CXR in 6-12 hours. Consider chest tube if enlarging. Moderate AI confidence suggests clinical correlation is particularly important for management decisions.",
+        "ai_correlation": "Multi-modal AI confidence: 57.8%",
+        "clinical_reference": "AI-based comprehensive analysis",
+        "pathology_score": 0.5892836596965789,
+        "anatomical_correlation": {
+          "Left Lung": {
+            "coverage": 4.1,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Right Lung": {
+            "coverage": 4,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Mediastinum": {
+            "coverage": 1.3,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Facies Diaphragmatica": {
+            "coverage": 5.4,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Left Clavicle": {
+            "coverage": 0.5,
+            "relevance": "moderate",
+            "anatomical_significance": "Secondary involvement or related structure",
+            "coverage_quality": "adequate"
+          },
+          "Right Clavicle": {
+            "coverage": 0.5,
+            "relevance": "moderate",
+            "anatomical_significance": "Secondary involvement or related structure",
+            "coverage_quality": "adequate"
+          },
+          "Left Scapula": {
+            "coverage": 1.5,
+            "relevance": "moderate",
+            "anatomical_significance": "Secondary involvement or related structure",
+            "coverage_quality": "adequate"
+          },
+          "Right Scapula": {
+            "coverage": 1.4,
+            "relevance": "moderate",
+            "anatomical_significance": "Secondary involvement or related structure",
+            "coverage_quality": "adequate"
+          },
+          "clinical_context": {
+            "radiological_correlation": "Visible pleural line with absent lung markings peripherally, deep sulcus sign if supine",
+            "anatomical_pattern": "Diffuse/multifocal involvement pattern",
+            "diagnostic_confidence": "moderate",
+            "evidence_based_correlations": {
+              "radiological_pattern": "Pleural line with absence of lung markings peripherally, deep sulcus sign",
+              "pathophysiology": "Air in pleural space causing lung collapse",
+              "imaging_pearls": "Expiratory films may enhance visualization; tension PTX shows mediastinal shift",
+              "differential_imaging": "Skin folds, clothing artifacts can mimic pleural line",
+              "sources": "BTS Pneumothorax Guidelines, ACCP Consensus, Radiopaedia.org - Pneumothorax"
+            },
+            "clinical_significance": "Clinical significance depends on extent and clinical context Moderate anatomical correlation - clinical judgment important."
+          }
+        },
+        "inter_pathology_correlations": {
+          "has_correlations": true,
+          "correlation_count": 2,
+          "correlation_details": [
+            {
+              "correlated_pathology": "Emphysema",
+              "relationship_type": "Secondary spontaneous pneumothorax",
+              "clinical_significance": "High - indicates underlying lung disease with higher recurrence risk",
+              "urgency_level": "high",
+              "combined_confidence": 0.6007896959781647
+            },
+            {
+              "correlated_pathology": "Fracture",
+              "relationship_type": "Traumatic injury pattern",
+              "clinical_significance": "High - indicates chest trauma with potential for other injuries",
+              "urgency_level": "high",
+              "combined_confidence": 0.5749995410442352
+            }
+          ]
+        }
+      },
+      {
+        "pathology": "Consolidation",
+        "probability": 0.5763642191886902,
+        "location": "consolidated lung parenchyma with air bronchograms",
+        "severity": "Moderate probability",
+        "confidence": "mild",
+        "description": "AI multi-modal analysis detected consolidation with 57.6% classification confidence. GradCAM analysis reveals very high intensity activation (max: 1.000) covering 17.0% of the region of interest. Distribution pattern: focal with primary focus in central region.",
+        "anatomical_details": {
+          "Left Lung": 4.1,
+          "Right Lung": 4,
+          "Left Hilus Pulmonis": 0.3,
+          "Right Hilus Pulmonis": 0.4,
+          "Mediastinum": 1.3,
+          "Facies Diaphragmatica": 5.4,
+          "Heart": 2.6
+        },
+        "gradcam_metrics": {
+          "max_activation": 0.9997115731239319,
+          "mean_activation": 0.27936625480651855,
+          "activation_coverage": 0.16951370239257812,
+          "intensity_level": "Very High",
+          "focal_points": "Multiple distributed foci",
+          "activation_quality": "Strong"
+        },
+        "spatial_distribution": {
+          "primary_quadrant": "Central",
+          "pattern": "Focal",
+          "secondary_areas": "None",
+          "activation_intensity": "High"
+        },
+        "differential": "Possible consolidation vs overlapping structures vs technical factors. Additional views or CT may help characterization. Low-moderate confidence finding requires clinical correlation for confirmation.",
+        "follow_up": "Clinical correlation for infectious vs inflammatory cause. Antibiotic therapy if indicated. Follow-up imaging in 4-6 weeks to ensure resolution. Moderate AI confidence suggests clinical correlation is particularly important for management decisions.",
+        "ai_correlation": "Multi-modal AI confidence: 57.6%",
+        "clinical_reference": "AI-based comprehensive analysis",
+        "pathology_score": 0.5884346089363098,
+        "anatomical_correlation": {
+          "Left Lung": {
+            "coverage": 4.1,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Right Lung": {
+            "coverage": 4,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Left Hilus Pulmonis": {
+            "coverage": 0.3,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Right Hilus Pulmonis": {
+            "coverage": 0.4,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Mediastinum": {
+            "coverage": 1.3,
+            "relevance": "moderate",
+            "anatomical_significance": "Secondary involvement or related structure",
+            "coverage_quality": "adequate"
+          },
+          "Facies Diaphragmatica": {
+            "coverage": 5.4,
+            "relevance": "moderate",
+            "anatomical_significance": "Secondary involvement or related structure",
+            "coverage_quality": "adequate"
+          },
+          "Heart": {
+            "coverage": 2.6,
+            "relevance": "moderate",
+            "anatomical_significance": "Secondary involvement or related structure",
+            "coverage_quality": "adequate"
+          },
+          "clinical_context": {
+            "radiological_correlation": "Homogeneous opacification with air bronchograms, silhouette sign present",
+            "anatomical_pattern": "Diffuse/multifocal involvement pattern",
+            "diagnostic_confidence": "moderate",
+            "evidence_based_correlations": {
+              "radiological_pattern": "Homogeneous increased density with air bronchograms, maintains lung volume",
+              "pathophysiology": "Alveolar space filling with fluid, cells, or other material",
+              "imaging_pearls": "Air bronchograms distinguish from atelectasis; silhouette sign helps localization",
+              "differential_imaging": "Distinguished from mass by presence of air bronchograms and lack of mass effect",
+              "sources": "The Radiology Assistant - Consolidation, ACR Appropriateness Criteria, RSNA RadiAiD"
+            },
+            "clinical_significance": "Clinical significance depends on extent and clinical context Moderate anatomical correlation - clinical judgment important."
+          }
+        },
+        "inter_pathology_correlations": {
+          "has_correlations": true,
+          "correlation_count": 1,
+          "correlation_details": [
+            {
+              "correlated_pathology": "Effusion",
+              "relationship_type": "Pneumonia with parapneumonic effusion",
+              "clinical_significance": "Moderate-high - may require drainage if complicated",
+              "urgency_level": "moderate-high",
+              "combined_confidence": 0.5867113769054413
+            }
+          ]
+        }
+      },
+      {
+        "pathology": "Fracture",
+        "probability": 0.5716249942779541,
+        "location": "osseous structures including ribs and thoracic skeleton",
+        "severity": "Moderate probability",
+        "confidence": "mild",
+        "description": "AI multi-modal analysis detected fracture with 57.2% classification confidence. GradCAM analysis reveals very high intensity activation (max: 1.000) covering 13.9% of the region of interest. Distribution pattern: focal with primary focus in central region.",
+        "anatomical_details": {
+          "Left Clavicle": 0.5,
+          "Right Clavicle": 0.5,
+          "Left Scapula": 1.5,
+          "Right Scapula": 1.4,
+          "Spine": 3.1,
+          "Mediastinum": 1.3,
+          "Left Lung": 4.1,
+          "Right Lung": 4,
+          "Facies Diaphragmatica": 5.4
+        },
+        "gradcam_metrics": {
+          "max_activation": 0.9997554421424866,
+          "mean_activation": 0.207368403673172,
+          "activation_coverage": 0.1391582489013672,
+          "intensity_level": "Very High",
+          "focal_points": "Multiple distributed foci",
+          "activation_quality": "Strong"
+        },
+        "spatial_distribution": {
+          "primary_quadrant": "Central",
+          "pattern": "Focal",
+          "secondary_areas": "None",
+          "activation_intensity": "High"
+        },
+        "differential": "Possible fracture vs overlying structures vs technical factors. Additional views or CT may clarify findings. Low-moderate confidence finding requires clinical correlation for confirmation.",
+        "follow_up": "Pain management and supportive care. Assess for underlying pathologic process. Follow-up imaging to monitor healing. Moderate AI confidence suggests clinical correlation is particularly important for management decisions.",
+        "ai_correlation": "Multi-modal AI confidence: 57.2%",
+        "clinical_reference": "AI-based comprehensive analysis",
+        "pathology_score": 0.5860174462795257,
+        "anatomical_correlation": {
+          "Left Clavicle": {
+            "coverage": 0.5,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Right Clavicle": {
+            "coverage": 0.5,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Left Scapula": {
+            "coverage": 1.5,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Right Scapula": {
+            "coverage": 1.4,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Spine": {
+            "coverage": 3.1,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Mediastinum": {
+            "coverage": 1.3,
+            "relevance": "moderate",
+            "anatomical_significance": "Secondary involvement or related structure",
+            "coverage_quality": "adequate"
+          },
+          "Left Lung": {
+            "coverage": 4.1,
+            "relevance": "moderate",
+            "anatomical_significance": "Secondary involvement or related structure",
+            "coverage_quality": "adequate"
+          },
+          "Right Lung": {
+            "coverage": 4,
+            "relevance": "moderate",
+            "anatomical_significance": "Secondary involvement or related structure",
+            "coverage_quality": "adequate"
+          },
+          "Facies Diaphragmatica": {
+            "coverage": 5.4,
+            "relevance": "moderate",
+            "anatomical_significance": "Secondary involvement or related structure",
+            "coverage_quality": "adequate"
+          },
+          "clinical_context": {
+            "radiological_correlation": "Cortical disruption, may have associated pneumothorax or hemothorax",
+            "anatomical_pattern": "Diffuse/multifocal involvement pattern",
+            "diagnostic_confidence": "moderate",
+            "evidence_based_correlations": {
+              "radiological_pattern": "Cortical disruption of ribs, clavicle, scapula, or spine",
+              "pathophysiology": "Bone discontinuity from trauma, pathologic process, or stress",
+              "imaging_pearls": "Multiple rib fractures may indicate severe trauma; pathologic fractures suggest malignancy",
+              "differential_imaging": "CT helpful for detection of subtle fractures and complications",
+              "sources": "ACR Appropriateness Criteria - Chest trauma, EAST Guidelines, Orthopedic Trauma"
+            },
+            "clinical_significance": "Clinical significance depends on extent and clinical context Moderate anatomical correlation - clinical judgment important."
+          }
+        },
+        "inter_pathology_correlations": {
+          "has_correlations": true,
+          "correlation_count": 1,
+          "correlation_details": [
+            {
+              "correlated_pathology": "Pneumothorax",
+              "relationship_type": "Traumatic injury pattern",
+              "clinical_significance": "High - indicates chest trauma with potential for other injuries",
+              "urgency_level": "high",
+              "combined_confidence": 0.5749995410442352
+            }
+          ]
+        }
+      },
+      {
+        "pathology": "Lung Lesion",
+        "probability": 0.5516191720962524,
+        "location": "focal pulmonary abnormality",
+        "severity": "Moderate probability",
+        "confidence": "mild",
+        "description": "AI multi-modal analysis detected lung lesion with 55.2% classification confidence. GradCAM analysis reveals very high intensity activation (max: 1.000) covering 15.1% of the region of interest. Distribution pattern: focal with primary focus in central region.",
+        "anatomical_details": {
+          "Left Lung": 4.1,
+          "Right Lung": 4,
+          "Left Hilus Pulmonis": 0.3,
+          "Right Hilus Pulmonis": 0.4,
+          "Mediastinum": 1.3,
+          "Facies Diaphragmatica": 5.4,
+          "Heart": 2.6
+        },
+        "gradcam_metrics": {
+          "max_activation": 0.9999998807907104,
+          "mean_activation": 0.2204565405845642,
+          "activation_coverage": 0.15129661560058594,
+          "intensity_level": "Very High",
+          "focal_points": "Multiple distributed foci",
+          "activation_quality": "Strong"
+        },
+        "spatial_distribution": {
+          "primary_quadrant": "Central",
+          "pattern": "Focal",
+          "secondary_areas": "None",
+          "activation_intensity": "High"
+        },
+        "differential": "Possible lung lesion vs normal variant vs technical artifact. Follow-up imaging and clinical correlation recommended. Low-moderate confidence finding requires clinical correlation for confirmation.",
+        "follow_up": "Contrast-enhanced CT for characterization. Clinical correlation with symptoms and risk factors. Appropriate specialist referral based on findings. Moderate AI confidence suggests clinical correlation is particularly important for management decisions.",
+        "ai_correlation": "Multi-modal AI confidence: 55.2%",
+        "clinical_reference": "AI-based comprehensive analysis",
+        "pathology_score": 0.5761121435165405,
+        "anatomical_correlation": {
+          "Left Lung": {
+            "coverage": 4.1,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Right Lung": {
+            "coverage": 4,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Left Hilus Pulmonis": {
+            "coverage": 0.3,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Right Hilus Pulmonis": {
+            "coverage": 0.4,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Mediastinum": {
+            "coverage": 1.3,
+            "relevance": "moderate",
+            "anatomical_significance": "Secondary involvement or related structure",
+            "coverage_quality": "adequate"
+          },
+          "Facies Diaphragmatica": {
+            "coverage": 5.4,
+            "relevance": "moderate",
+            "anatomical_significance": "Secondary involvement or related structure",
+            "coverage_quality": "adequate"
+          },
+          "Heart": {
+            "coverage": 2.6,
+            "relevance": "moderate",
+            "anatomical_significance": "Secondary involvement or related structure",
+            "coverage_quality": "adequate"
+          },
+          "clinical_context": {
+            "radiological_correlation": "Non-specific pulmonary lesion requiring characterization and follow-up",
+            "anatomical_pattern": "Diffuse/multifocal involvement pattern",
+            "diagnostic_confidence": "moderate",
+            "evidence_based_correlations": {
+              "radiological_pattern": "Variable appearance: nodular, mass-like, or infiltrative pattern",
+              "pathophysiology": "Non-specific term for focal pulmonary abnormality requiring characterization",
+              "imaging_pearls": "Size, margins, enhancement pattern, and growth rate help characterization",
+              "differential_imaging": "CT with contrast and PET may help distinguish benign from malignant",
+              "sources": "ACR Appropriateness Criteria, NCCN Guidelines, Radiopaedia.org"
+            },
+            "clinical_significance": "Clinical significance depends on extent and clinical context Moderate anatomical correlation - clinical judgment important."
+          }
+        },
+        "inter_pathology_correlations": {
+          "has_correlations": false,
+          "correlation_count": 0,
+          "correlation_details": []
+        }
+      },
+      {
+        "pathology": "Edema",
+        "probability": 0.5476782917976379,
+        "location": "bilateral perihilar and lower lung zones",
+        "severity": "Moderate probability",
+        "confidence": "mild",
+        "description": "AI multi-modal analysis detected edema with 54.8% classification confidence. GradCAM analysis reveals very high intensity activation (max: 0.999) covering 5.2% of the region of interest. Distribution pattern: focal with primary focus in central region.",
+        "anatomical_details": {
+          "Left Lung": 4.1,
+          "Right Lung": 4,
+          "Heart": 2.6,
+          "Left Hilus Pulmonis": 0.3,
+          "Right Hilus Pulmonis": 0.4,
+          "Mediastinum": 1.3,
+          "Facies Diaphragmatica": 5.4,
+          "Aorta": 0.3
+        },
+        "gradcam_metrics": {
+          "max_activation": 0.9993417859077454,
+          "mean_activation": 0.09022475779056549,
+          "activation_coverage": 0.05206584930419922,
+          "intensity_level": "Very High",
+          "focal_points": "Multiple distributed foci",
+          "activation_quality": "Strong"
+        },
+        "spatial_distribution": {
+          "primary_quadrant": "Central",
+          "pattern": "Focal",
+          "secondary_areas": "None",
+          "activation_intensity": "High"
+        },
+        "differential": "Possible early edema vs bilateral pneumonia vs other causes of bilateral opacities. Clinical correlation with cardiac status essential. Low-moderate confidence finding requires clinical correlation for confirmation.",
+        "follow_up": "Optimize heart failure management with diuretics and ACE inhibitors/ARBs. Monitor electrolytes and renal function. Echocardiography to assess cardiac function. Follow-up CXR in 24-48 hours. Moderate AI confidence suggests clinical correlation is particularly important for management decisions.",
+        "ai_correlation": "Multi-modal AI confidence: 54.8%",
+        "clinical_reference": "AI-based comprehensive analysis",
+        "pathology_score": 0.5737458133697508,
+        "anatomical_correlation": {
+          "Left Lung": {
+            "coverage": 4.1,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Right Lung": {
+            "coverage": 4,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Heart": {
+            "coverage": 2.6,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Left Hilus Pulmonis": {
+            "coverage": 0.3,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Right Hilus Pulmonis": {
+            "coverage": 0.4,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Mediastinum": {
+            "coverage": 1.3,
+            "relevance": "moderate",
+            "anatomical_significance": "Secondary involvement or related structure",
+            "coverage_quality": "adequate"
+          },
+          "Facies Diaphragmatica": {
+            "coverage": 5.4,
+            "relevance": "moderate",
+            "anatomical_significance": "Secondary involvement or related structure",
+            "coverage_quality": "adequate"
+          },
+          "Aorta": {
+            "coverage": 0.3,
+            "relevance": "moderate",
+            "anatomical_significance": "Secondary involvement or related structure",
+            "coverage_quality": "adequate"
+          },
+          "clinical_context": {
+            "radiological_correlation": "Bilateral symmetrical opacities, Kerley B lines, cephalization of vessels",
+            "anatomical_pattern": "Diffuse/multifocal involvement pattern",
+            "diagnostic_confidence": "moderate",
+            "evidence_based_correlations": {
+              "radiological_pattern": "Bilateral perihilar opacities, Kerley lines, cardiomegaly, pleural effusions",
+              "pathophysiology": "Increased pulmonary capillary pressure or permeability causing interstitial/alveolar fluid",
+              "imaging_pearls": "Butterfly or bat-wing pattern classic for cardiogenic edema",
+              "differential_imaging": "ARDS shows bilateral infiltrates without cardiomegaly",
+              "sources": "AHA/ACC Guidelines, NCBI StatPearls - Pulmonary edema, ESC Guidelines"
+            },
+            "clinical_significance": "Clinical significance depends on extent and clinical context Moderate anatomical correlation - clinical judgment important."
+          }
+        },
+        "inter_pathology_correlations": {
+          "has_correlations": true,
+          "correlation_count": 1,
+          "correlation_details": [
+            {
+              "correlated_pathology": "Cardiomegaly",
+              "relationship_type": "Congestive heart failure spectrum",
+              "clinical_significance": "High - suggests decompensated heart failure requiring urgent management",
+              "urgency_level": "high",
+              "combined_confidence": 0.5977326035499573
+            }
+          ]
+        }
+      },
+      {
+        "pathology": "Pneumonia",
+        "probability": 0.5366494059562683,
+        "location": "consolidated pulmonary segments",
+        "severity": "Moderate probability",
+        "confidence": "mild",
+        "description": "AI multi-modal analysis detected pneumonia with 53.7% classification confidence. GradCAM analysis reveals very high intensity activation (max: 1.000) covering 13.8% of the region of interest. Distribution pattern: focal with primary focus in central region.",
+        "anatomical_details": {
+          "Left Lung": 4.1,
+          "Right Lung": 4,
+          "Left Hilus Pulmonis": 0.3,
+          "Right Hilus Pulmonis": 0.4,
+          "Mediastinum": 1.3,
+          "Facies Diaphragmatica": 5.4,
+          "Heart": 2.6
+        },
+        "gradcam_metrics": {
+          "max_activation": 0.999914288520813,
+          "mean_activation": 0.16136009991168976,
+          "activation_coverage": 0.1381692886352539,
+          "intensity_level": "Very High",
+          "focal_points": "Multiple distributed foci",
+          "activation_quality": "Strong"
+        },
+        "spatial_distribution": {
+          "primary_quadrant": "Central",
+          "pattern": "Focal",
+          "secondary_areas": "None",
+          "activation_intensity": "High"
+        },
+        "differential": "Consider pneumonia vs atelectasis, aspiration, or other causes of consolidation. Clinical correlation with symptoms, laboratory findings essential. Low-moderate confidence finding requires clinical correlation for confirmation.",
+        "follow_up": "Antibiotic therapy as appropriate for community vs hospital-acquired pneumonia. Outpatient management with close follow-up. Repeat CXR in 4-6 weeks if symptoms persist or worsen. Moderate AI confidence suggests clinical correlation is particularly important for management decisions.",
+        "ai_correlation": "Multi-modal AI confidence: 53.7%",
+        "clinical_reference": "AI-based comprehensive analysis",
+        "pathology_score": 0.5685753281116485,
+        "anatomical_correlation": {
+          "Left Lung": {
+            "coverage": 4.1,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Right Lung": {
+            "coverage": 4,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Left Hilus Pulmonis": {
+            "coverage": 0.3,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Right Hilus Pulmonis": {
+            "coverage": 0.4,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Mediastinum": {
+            "coverage": 1.3,
+            "relevance": "moderate",
+            "anatomical_significance": "Secondary involvement or related structure",
+            "coverage_quality": "adequate"
+          },
+          "Facies Diaphragmatica": {
+            "coverage": 5.4,
+            "relevance": "moderate",
+            "anatomical_significance": "Secondary involvement or related structure",
+            "coverage_quality": "adequate"
+          },
+          "Heart": {
+            "coverage": 2.6,
+            "relevance": "moderate",
+            "anatomical_significance": "Secondary involvement or related structure",
+            "coverage_quality": "adequate"
+          },
+          "clinical_context": {
+            "radiological_correlation": "Consolidation pattern with air bronchograms, may have parapneumonic effusion",
+            "anatomical_pattern": "Diffuse/multifocal involvement pattern",
+            "diagnostic_confidence": "moderate",
+            "evidence_based_correlations": {
+              "radiological_pattern": "Airspace opacification, air bronchograms, lobar or segmental distribution",
+              "pathophysiology": "Inflammatory consolidation with alveolar filling and potential bronchial involvement",
+              "imaging_pearls": "Silhouette sign helps localize to specific lobes; round pneumonia more common in children",
+              "differential_imaging": "Distinguished from atelectasis by volume loss absence and air bronchograms presence",
+              "sources": "IDSA/ATS Guidelines, NCBI StatPearls - Pneumonia, Radiopaedia.org"
+            },
+            "clinical_significance": "Clinical significance depends on extent and clinical context Moderate anatomical correlation - clinical judgment important."
+          }
+        },
+        "inter_pathology_correlations": {
+          "has_correlations": true,
+          "correlation_count": 1,
+          "correlation_details": [
+            {
+              "correlated_pathology": "Effusion",
+              "relationship_type": "Parapneumonic effusion",
+              "clinical_significance": "Moderate-high - may indicate complicated pneumonia or empyema",
+              "urgency_level": "moderate-high",
+              "combined_confidence": 0.5668539702892303
+            }
+          ]
+        }
+      },
+      {
+        "pathology": "Hernia",
+        "probability": 0.5033813714981079,
+        "location": "diaphragmatic region with herniated contents",
+        "severity": "Moderate probability",
+        "confidence": "mild",
+        "description": "AI multi-modal analysis detected hernia with 50.3% classification confidence. GradCAM analysis reveals very high intensity activation (max: 0.999) covering 20.3% of the region of interest. Distribution pattern: focal with primary focus in central region.",
+        "anatomical_details": {
+          "Facies Diaphragmatica": 5.4,
+          "Mediastinum": 1.3,
+          "Heart": 2.6,
+          "Weasand": 0.8,
+          "Left Lung": 4.1,
+          "Right Lung": 4,
+          "Aorta": 0.3
+        },
+        "gradcam_metrics": {
+          "max_activation": 0.9989786744117737,
+          "mean_activation": 0.2729509174823761,
+          "activation_coverage": 0.20288848876953125,
+          "intensity_level": "Very High",
+          "focal_points": "Multiple distributed foci",
+          "activation_quality": "Strong"
+        },
+        "spatial_distribution": {
+          "primary_quadrant": "Central",
+          "pattern": "Focal",
+          "secondary_areas": "None",
+          "activation_intensity": "High"
+        },
+        "differential": "Possible hernia vs normal variant vs technical factors. Additional imaging and clinical correlation recommended. Low-moderate confidence finding requires clinical correlation for confirmation.",
+        "follow_up": "Surgical evaluation for repair consideration. Assess symptoms and functional impact. CT imaging for planning if surgery indicated. Moderate AI confidence suggests clinical correlation is particularly important for management decisions.",
+        "ai_correlation": "Multi-modal AI confidence: 50.3%",
+        "clinical_reference": "AI-based comprehensive analysis",
+        "pathology_score": 0.5517900650501252,
+        "anatomical_correlation": {
+          "Facies Diaphragmatica": {
+            "coverage": 5.4,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Mediastinum": {
+            "coverage": 1.3,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Heart": {
+            "coverage": 2.6,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Weasand": {
+            "coverage": 0.8,
+            "relevance": "high",
+            "anatomical_significance": "Primary pathology site",
+            "coverage_quality": "adequate"
+          },
+          "Left Lung": {
+            "coverage": 4.1,
+            "relevance": "moderate",
+            "anatomical_significance": "Secondary involvement or related structure",
+            "coverage_quality": "adequate"
+          },
+          "Right Lung": {
+            "coverage": 4,
+            "relevance": "moderate",
+            "anatomical_significance": "Secondary involvement or related structure",
+            "coverage_quality": "adequate"
+          },
+          "Aorta": {
+            "coverage": 0.3,
+            "relevance": "moderate",
+            "anatomical_significance": "Secondary involvement or related structure",
+            "coverage_quality": "adequate"
+          },
+          "clinical_context": {
+            "radiological_correlation": "Diaphragmatic hernia with bowel gas pattern in thorax, mediastinal shift possible",
+            "anatomical_pattern": "Diffuse/multifocal involvement pattern",
+            "diagnostic_confidence": "moderate",
+            "evidence_based_correlations": {
+              "radiological_pattern": "Bowel gas pattern in thorax, mediastinal shift, elevated hemidiaphragm",
+              "pathophysiology": "Herniation of abdominal contents through diaphragmatic defect",
+              "imaging_pearls": "Bochdalek hernia posterolateral; Morgagni hernia anterior; hiatal hernia medial",
+              "differential_imaging": "CT or MRI helpful for surgical planning; oral contrast may delineate bowel",
+              "sources": "Radiopaedia.org - Diaphragmatic hernia, NCBI StatPearls, Pediatric Surgery Guidelines"
+            },
+            "clinical_significance": "Clinical significance depends on extent and clinical context Moderate anatomical correlation - clinical judgment important."
+          }
+        },
+        "inter_pathology_correlations": {
+          "has_correlations": false,
+          "correlation_count": 0,
+          "correlation_details": []
+        }
+      }
+    ],
+    "recommendations": [
+      "Clinical correlation strongly recommended for AI-detected abnormalities",
+      "Multidisciplinary approach recommended given multiple potential abnormalities",
+      "Follow-up imaging to assess progression or response to treatment"
+    ],
+    "image_quality_assessment": "Limited image quality for comprehensive AI analysis. Limited image quality may affect diagnostic confidence. Average anatomical coverage: 1.9% (range: 0.3%-5.4%). Limited visualization: Left Lung, Right Lung, Heart, Mediastinum. Total anatomical structures identified: 14. Image quality may limit detailed analysis; clinical correlation especially important.",
+    "ai_analysis_integration": {
+      "classification_validation": "AI detected 18 potential pathologies with average confidence 59.3% (max: 64.8%, high-confidence: 0)",
+      "segmentation_validation": "Anatomical segmentation identified 14 distinct regions with 1.9% average coverage (0 well-segmented regions)",
+      "gradcam_validation": "GradCAM activation mapping provided for 18 pathologies with 18 high-intensity activation zones",
+      "inter_pathology_validation": "Inter-pathology analysis identified 11 clinically significant correlation(s) with 5 high-priority relationship(s) and 5 clinical pattern(s).",
+      "multimodal_agreement_score": 0.4374285714285715,
+      "ai_human_agreement": 0.9374857142857143,
+      "interpretation_certainty": "moderate - satisfactory AI analysis quality with correlation insights",
+      "analysis_quality_metrics": {
+        "classification_quality": "good",
+        "segmentation_quality": "adequate",
+        "gradcam_quality": "excellent",
+        "correlation_quality": "good"
+      },
+      "technical_assessment": {
+        "total_ai_modalities": 4,
+        "successful_analyses": 4,
+        "analysis_completeness": "100%"
+      },
+      "correlation_metrics": {
+        "total_correlations": 11,
+        "clinical_patterns": 5,
+        "confidence_level": "moderate",
+        "highest_urgency": "moderate-high"
+      }
+    },
+    "confidence_score": 0.7,
+    "raw_vlm_response": "AI-Generated Comprehensive Medical Report\n==========================================\n\nReport Generated: 2025-09-11 11:50:22\nAnalysis Method: Multi-Modal AI Analysis (Classification + Segmentation + GradCAM)\nProcessing Time: 0.00 seconds\nOverall Confidence: 70.0%\n\nCLINICAL SUMMARY:\nAI analysis indicates multiple potential abnormalities including Cardiomegaly, Fibrosis, Infiltration. Comprehensive clinical evaluation recommended to determine primary pathology and appropriate management.\n\nCOMPREHENSIVE PATHOLOGY ANALYSIS:\n================================\n\n1. INTER-PATHOLOGY CLINICAL CORRELATIONS:\n   ├─ Classification Probability: 65.0%\n   ├─ Confidence Level: Moderate\n   ├─ Primary Location: Multiple anatomical regions\n   ├─ Severity Assessment: 11 clinically significant correlation(s)\n   ├─ Clinical Description: URGENT: 5 high-priority pathology correlation(s) identified requiring immediate clinical attention: • Congestive heart failure spectrum: High - suggests decompensated heart failure requiring urgent management • Multifocal pulmonary lesions: High - concerning for malignancy (primary vs metastatic) • Obstructive atelectasis: High - suggests endobronchial obstruction by mass lesion • Secondary spontaneous pneumothorax: High - indicates underlying lung disease with higher recurrence risk • Traumatic injury pattern: High - indicates chest trauma with potential for other injuries CLINICAL PATTERNS IDENTIFIED (5 strong pattern(s)): • Cardiac decompensation pattern: Comprehensive cardiac evaluation and heart failure management indicated • Infectious/inflammatory pattern: Comprehensive infectious workup and antimicrobial therapy consideration • COPD complication pattern: COPD exacerbation management and complication assessment needed • Suspicious for malignancy pattern: Urgent oncological evaluation and tissue sampling consideration • Chest trauma pattern: Comprehensive trauma evaluation and management protocols MODERATE PRIORITY: 6 correlation(s) requiring timely evaluation: • Cor pulmonale vs primary cardiac disease with lung involvement • Cor pulmonale vs ischemic heart disease in COPD patient • Pneumonia with parapneumonic effusion vs inflammatory disease • Chronic empyema vs mesothelioma vs metastatic pleural disease • Simple vs complicated parapneumonic effusion vs empyema • Simple parapneumonic vs complicated parapneumonic vs empyema RECOMMENDATION: Immediate multidisciplinary consultation recommended given the complexity and urgency of inter-pathology correlations.\n   ├─ Differential Considerations: Standard clinical correlation\n   └─ Recommended Follow-up: Standard monitoring\n\n2. CARDIOMEGALY:\n   ├─ Classification Probability: 64.8%\n   ├─ Confidence Level: Moderate\n   ├─ Primary Location: enlarged cardiac silhouette and mediastinum\n   ├─ Severity Assessment: Moderate to high probability with notable activation\n   ├─ GradCAM Analysis:\n   │  ├─ Maximum Activation: 0.999\n   │  ├─ Mean Activation: 0.128\n   │  ├─ Activation Area Coverage: 6.7%\n   │  ├─ Activation Intensity: Very High\n   │  └─ Focal Points: Multiple distributed foci\n   ├─ Anatomical Segmentation:\n   │  ├─ Heart: 260.0% coverage\n   │  ├─ Mediastinum: 130.0% coverage\n   │  ├─ Aorta: 30.0% coverage\n   │  ├─ Facies Diaphragmatica: 540.0% coverage\n   │  ├─ Left Lung: 410.0% coverage\n   │  ├─ Right Lung: 400.0% coverage\n   │  ├─ Left Hilus Pulmonis: 30.0% coverage\n   │  ├─ Right Hilus Pulmonis: 40.0% coverage\n   ├─ Spatial Distribution:\n   │  ├─ Primary Quadrant: Central\n   │  ├─ Secondary Areas: None\n   │  └─ Distribution Pattern: Focal\n   ├─ Clinical Description: AI multi-modal analysis detected cardiomegaly with 64.8% classification confidence. GradCAM analysis reveals very high intensity activation (max: 0.999) covering 6.7% of the region of interest. Distribution pattern: focal with primary focus in central region.\n   ├─ Differential Considerations: Probable cardiomegaly vs pericardial effusion vs prominent cardiac silhouette due to technique. Consider heart failure, hypertensive heart disease, or valvular pathology. Moderate confidence finding warrants timely clinical evaluation.\n   └─ Recommended Follow-up: Echocardiography within 1-2 weeks. Cardiology evaluation recommended. Assess for symptoms of heart failure. Consider stress testing or coronary evaluation based on clinical context. Moderate AI confidence suggests clinical correlation is particularly important for management decisions.\n\n3. FIBROSIS:\n   ├─ Classification Probability: 63.2%\n   ├─ Confidence Level: Moderate\n   ├─ Primary Location: bilateral lung bases with reticular opacities\n   ├─ Severity Assessment: Moderate to high probability with notable activation\n   ├─ GradCAM Analysis:\n   │  ├─ Maximum Activation: 0.999\n   │  ├─ Mean Activation: 0.200\n   │  ├─ Activation Area Coverage: 15.3%\n   │  ├─ Activation Intensity: Very High\n   │  └─ Focal Points: Multiple distributed foci\n   ├─ Anatomical Segmentation:\n   │  ├─ Left Lung: 410.0% coverage\n   │  ├─ Right Lung: 400.0% coverage\n   │  ├─ Left Hilus Pulmonis: 30.0% coverage\n   │  ├─ Right Hilus Pulmonis: 40.0% coverage\n   │  ├─ Mediastinum: 130.0% coverage\n   │  ├─ Facies Diaphragmatica: 540.0% coverage\n   │  ├─ Heart: 260.0% coverage\n   ├─ Spatial Distribution:\n   │  ├─ Primary Quadrant: Central\n   │  ├─ Secondary Areas: None\n   │  └─ Distribution Pattern: Focal\n   ├─ Clinical Description: AI multi-modal analysis detected fibrosis with 63.2% classification confidence. GradCAM analysis reveals very high intensity activation (max: 0.999) covering 15.3% of the region of interest. Distribution pattern: focal with primary focus in central region.\n   ├─ Differential Considerations: Probable fibrotic changes vs chronic inflammation vs post-infectious changes. Consider high-resolution CT for pattern characterization and distribution. Moderate confidence finding warrants timely clinical evaluation.\n   └─ Recommended Follow-up: Pulmonology referral within 2-4 weeks. HRCT chest and PFTs. Consider antifibrotic therapy if idiopathic pulmonary fibrosis diagnosed. Serial monitoring of lung function. Moderate AI confidence suggests clinical correlation is particularly important for management decisions.\n\n4. INFILTRATION:\n   ├─ Classification Probability: 62.8%\n   ├─ Confidence Level: Moderate\n   ├─ Primary Location: pulmonary parenchyma with inflammatory infiltrates\n   ├─ Severity Assessment: Moderate to high probability with notable activation\n   ├─ GradCAM Analysis:\n   │  ├─ Maximum Activation: 0.999\n   │  ├─ Mean Activation: 0.376\n   │  ├─ Activation Area Coverage: 32.2%\n   │  ├─ Activation Intensity: Very High\n   │  └─ Focal Points: Multiple distributed foci\n   ├─ Anatomical Segmentation:\n   │  ├─ Left Lung: 410.0% coverage\n   │  ├─ Right Lung: 400.0% coverage\n   │  ├─ Left Hilus Pulmonis: 30.0% coverage\n   │  ├─ Right Hilus Pulmonis: 40.0% coverage\n   │  ├─ Mediastinum: 130.0% coverage\n   │  ├─ Facies Diaphragmatica: 540.0% coverage\n   │  ├─ Heart: 260.0% coverage\n   ├─ Spatial Distribution:\n   │  ├─ Primary Quadrant: Central\n   │  ├─ Secondary Areas: None\n   │  └─ Distribution Pattern: Focal\n   ├─ Clinical Description: AI multi-modal analysis detected infiltration with 62.8% classification confidence. GradCAM analysis reveals very high intensity activation (max: 0.999) covering 32.2% of the region of interest. Distribution pattern: focal with primary focus in central region.\n   ├─ Differential Considerations: Probable infiltrates vs atypical pneumonia vs early ARDS vs drug-induced pneumonitis. Consider clinical context and timeline. Moderate confidence finding warrants timely clinical evaluation.\n   └─ Recommended Follow-up: Clinical assessment for infectious vs inflammatory cause. Laboratory studies and targeted therapy. Follow-up imaging to monitor response. Moderate AI confidence suggests clinical correlation is particularly important for management decisions.\n\n5. PLEURAL_THICKENING:\n   ├─ Classification Probability: 62.5%\n   ├─ Confidence Level: Moderate\n   ├─ Primary Location: pleural surfaces with thickened pleura\n   ├─ Severity Assessment: Moderate to high probability with notable activation\n   ├─ GradCAM Analysis:\n   │  ├─ Maximum Activation: 1.000\n   │  ├─ Mean Activation: 0.258\n   │  ├─ Activation Area Coverage: 13.0%\n   │  ├─ Activation Intensity: Very High\n   │  └─ Focal Points: Multiple distributed foci\n   ├─ Anatomical Segmentation:\n   │  ├─ Left Lung: 410.0% coverage\n   │  ├─ Right Lung: 400.0% coverage\n   │  ├─ Facies Diaphragmatica: 540.0% coverage\n   │  ├─ Mediastinum: 130.0% coverage\n   │  ├─ Left Hilus Pulmonis: 30.0% coverage\n   │  ├─ Right Hilus Pulmonis: 40.0% coverage\n   │  ├─ Heart: 260.0% coverage\n   ├─ Spatial Distribution:\n   │  ├─ Primary Quadrant: Central\n   │  ├─ Secondary Areas: None\n   │  └─ Distribution Pattern: Focal\n   ├─ Clinical Description: AI multi-modal analysis detected pleural_thickening with 62.5% classification confidence. GradCAM analysis reveals very high intensity activation (max: 1.000) covering 13.0% of the region of interest. Distribution pattern: focal with primary focus in central region.\n   ├─ Differential Considerations: Probable pleural thickening vs loculated effusion vs pleural mass. Consider occupational exposure history and inflammatory markers. Moderate confidence finding warrants timely clinical evaluation.\n   └─ Recommended Follow-up: Chest CT for detailed evaluation. Assess occupational/environmental exposure history. Monitor with serial imaging. Consider inflammatory markers. Moderate AI confidence suggests clinical correlation is particularly important for management decisions.\n\n6. NODULE:\n   ├─ Classification Probability: 62.5%\n   ├─ Confidence Level: Moderate\n   ├─ Primary Location: discrete pulmonary nodular lesions\n   ├─ Severity Assessment: Moderate to high probability with notable activation\n   ├─ GradCAM Analysis:\n   │  ├─ Maximum Activation: 1.000\n   │  ├─ Mean Activation: 0.223\n   │  ├─ Activation Area Coverage: 9.2%\n   │  ├─ Activation Intensity: Very High\n   │  └─ Focal Points: Multiple distributed foci\n   ├─ Anatomical Segmentation:\n   │  ├─ Left Lung: 410.0% coverage\n   │  ├─ Right Lung: 400.0% coverage\n   │  ├─ Left Hilus Pulmonis: 30.0% coverage\n   │  ├─ Right Hilus Pulmonis: 40.0% coverage\n   │  ├─ Mediastinum: 130.0% coverage\n   │  ├─ Facies Diaphragmatica: 540.0% coverage\n   │  ├─ Heart: 260.0% coverage\n   ├─ Spatial Distribution:\n   │  ├─ Primary Quadrant: Central\n   │  ├─ Secondary Areas: None\n   │  └─ Distribution Pattern: Focal\n   ├─ Clinical Description: AI multi-modal analysis detected nodule with 62.5% classification confidence. GradCAM analysis reveals very high intensity activation (max: 1.000) covering 9.2% of the region of interest. Distribution pattern: focal with primary focus in central region.\n   ├─ Differential Considerations: Probable pulmonary nodule vs prominent vessel vs artifact. Assess characteristics: size, margins, calcification. Consider prior imaging for stability. Moderate confidence finding warrants timely clinical evaluation.\n   └─ Recommended Follow-up: Follow Fleischner Society guidelines based on nodule size and risk factors. CT surveillance at appropriate intervals (3-12 months depending on size and characteristics). Smoking cessation counseling. Moderate AI confidence suggests clinical correlation is particularly important for management decisions.\n\n7. ATELECTASIS:\n   ├─ Classification Probability: 62.4%\n   ├─ Confidence Level: Moderate\n   ├─ Primary Location: collapsed lung regions with volume loss\n   ├─ Severity Assessment: Moderate to high probability with notable activation\n   ├─ GradCAM Analysis:\n   │  ├─ Maximum Activation: 1.000\n   │  ├─ Mean Activation: 0.217\n   │  ├─ Activation Area Coverage: 17.3%\n   │  ├─ Activation Intensity: Very High\n   │  └─ Focal Points: Multiple distributed foci\n   ├─ Anatomical Segmentation:\n   │  ├─ Left Lung: 410.0% coverage\n   │  ├─ Right Lung: 400.0% coverage\n   │  ├─ Left Hilus Pulmonis: 30.0% coverage\n   │  ├─ Right Hilus Pulmonis: 40.0% coverage\n   │  ├─ Mediastinum: 130.0% coverage\n   │  ├─ Facies Diaphragmatica: 540.0% coverage\n   │  ├─ Heart: 260.0% coverage\n   ├─ Spatial Distribution:\n   │  ├─ Primary Quadrant: Central\n   │  ├─ Secondary Areas: None\n   │  └─ Distribution Pattern: Focal\n   ├─ Clinical Description: AI multi-modal analysis detected atelectasis with 62.4% classification confidence. GradCAM analysis reveals very high intensity activation (max: 1.000) covering 17.3% of the region of interest. Distribution pattern: focal with primary focus in central region.\n   ├─ Differential Considerations: Atelectasis vs consolidation vs pleural disease. Consider post-operative atelectasis, mucus plugging, or endobronchial lesion. Bronchoscopy may be indicated. Moderate confidence finding warrants timely clinical evaluation.\n   └─ Recommended Follow-up: Incentive spirometry and chest physiotherapy. Follow-up CXR in 2-4 weeks. Consider bronchoscopy if persistent or recurrent. Assess for underlying causes (mucus plugging, mass). Moderate AI confidence suggests clinical correlation is particularly important for management decisions.\n\n8. EMPHYSEMA:\n   ├─ Classification Probability: 62.3%\n   ├─ Confidence Level: Moderate\n   ├─ Primary Location: hyperinflated lung fields with bullous changes\n   ├─ Severity Assessment: Moderate to high probability with notable activation\n   ├─ GradCAM Analysis:\n   │  ├─ Maximum Activation: 1.000\n   │  ├─ Mean Activation: 0.118\n   │  ├─ Activation Area Coverage: 2.6%\n   │  ├─ Activation Intensity: Very High\n   │  └─ Focal Points: Multiple distributed foci\n   ├─ Anatomical Segmentation:\n   │  ├─ Left Lung: 410.0% coverage\n   │  ├─ Right Lung: 400.0% coverage\n   │  ├─ Facies Diaphragmatica: 540.0% coverage\n   │  ├─ Mediastinum: 130.0% coverage\n   │  ├─ Left Hilus Pulmonis: 30.0% coverage\n   │  ├─ Right Hilus Pulmonis: 40.0% coverage\n   │  ├─ Heart: 260.0% coverage\n   ├─ Spatial Distribution:\n   │  ├─ Primary Quadrant: Central\n   │  ├─ Secondary Areas: None\n   │  └─ Distribution Pattern: Focal\n   ├─ Clinical Description: AI multi-modal analysis detected emphysema with 62.3% classification confidence. GradCAM analysis reveals very high intensity activation (max: 1.000) covering 2.6% of the region of interest. Distribution pattern: focal with primary focus in central region.\n   ├─ Differential Considerations: Probable emphysema vs chronic bronchitis vs asthma with hyperinflation. Consider COPD phenotyping and pulmonary function testing. Moderate confidence finding warrants timely clinical evaluation.\n   └─ Recommended Follow-up: Pulmonology consultation. Complete pulmonary function testing. Optimize bronchodilator therapy. Vaccination (influenza, pneumococcal). Pulmonary rehabilitation. Moderate AI confidence suggests clinical correlation is particularly important for management decisions.\n\n9. ENLARGED CARDIOMEDIASTINUM:\n   ├─ Classification Probability: 60.7%\n   ├─ Confidence Level: Moderate\n   ├─ Primary Location: widened mediastinal structures\n   ├─ Severity Assessment: Moderate to high probability with notable activation\n   ├─ GradCAM Analysis:\n   │  ├─ Maximum Activation: 1.000\n   │  ├─ Mean Activation: 0.123\n   │  ├─ Activation Area Coverage: 8.0%\n   │  ├─ Activation Intensity: Very High\n   │  └─ Focal Points: Multiple distributed foci\n   ├─ Anatomical Segmentation:\n   │  ├─ Heart: 260.0% coverage\n   │  ├─ Mediastinum: 130.0% coverage\n   │  ├─ Aorta: 30.0% coverage\n   │  ├─ Weasand: 80.0% coverage\n   │  ├─ Left Lung: 410.0% coverage\n   │  ├─ Right Lung: 400.0% coverage\n   │  ├─ Left Hilus Pulmonis: 30.0% coverage\n   │  ├─ Right Hilus Pulmonis: 40.0% coverage\n   ├─ Spatial Distribution:\n   │  ├─ Primary Quadrant: Central\n   │  ├─ Secondary Areas: None\n   │  └─ Distribution Pattern: Focal\n   ├─ Clinical Description: AI multi-modal analysis detected enlarged cardiomediastinum with 60.7% classification confidence. GradCAM analysis reveals very high intensity activation (max: 1.000) covering 8.0% of the region of interest. Distribution pattern: focal with primary focus in central region.\n   ├─ Differential Considerations: Probable mediastinal enlargement vs technique factors vs overlying structures. Consider CT angiography for vascular assessment. Moderate confidence finding warrants timely clinical evaluation.\n   └─ Recommended Follow-up: Contrast-enhanced CT chest for detailed evaluation. Echocardiography for cardiac assessment. Appropriate specialist consultation based on findings. Moderate AI confidence suggests clinical correlation is particularly important for management decisions.\n\n10. MASS:\n   ├─ Classification Probability: 60.5%\n   ├─ Confidence Level: Moderate\n   ├─ Primary Location: large pulmonary mass lesions\n   ├─ Severity Assessment: Moderate to high probability with notable activation\n   ├─ GradCAM Analysis:\n   │  ├─ Maximum Activation: 1.000\n   │  ├─ Mean Activation: 0.209\n   │  ├─ Activation Area Coverage: 8.0%\n   │  ├─ Activation Intensity: Very High\n   │  └─ Focal Points: Multiple distributed foci\n   ├─ Anatomical Segmentation:\n   │  ├─ Left Lung: 410.0% coverage\n   │  ├─ Right Lung: 400.0% coverage\n   │  ├─ Mediastinum: 130.0% coverage\n   │  ├─ Left Hilus Pulmonis: 30.0% coverage\n   │  ├─ Right Hilus Pulmonis: 40.0% coverage\n   │  ├─ Heart: 260.0% coverage\n   │  ├─ Facies Diaphragmatica: 540.0% coverage\n   │  ├─ Aorta: 30.0% coverage\n   ├─ Spatial Distribution:\n   │  ├─ Primary Quadrant: Central\n   │  ├─ Secondary Areas: None\n   │  └─ Distribution Pattern: Focal\n   ├─ Clinical Description: AI multi-modal analysis detected mass with 60.5% classification confidence. GradCAM analysis reveals very high intensity activation (max: 1.000) covering 8.0% of the region of interest. Distribution pattern: focal with primary focus in central region.\n   ├─ Differential Considerations: Probable mass lesion vs large consolidation vs atelectasis with mass effect. Consider malignancy, infection (abscess), or vascular causes. Moderate confidence finding warrants timely clinical evaluation.\n   └─ Recommended Follow-up: Prompt evaluation with contrast-enhanced CT. Consider PET scan for characterization. Tissue sampling for diagnosis. Refer to thoracic oncology. Moderate AI confidence suggests clinical correlation is particularly important for management decisions.\n\n11. EFFUSION:\n   ├─ Classification Probability: 59.7%\n   ├─ Confidence Level: Mild\n   ├─ Primary Location: pleural spaces and costophrenic angles\n   ├─ Severity Assessment: Moderate probability\n   ├─ GradCAM Analysis:\n   │  ├─ Maximum Activation: 1.000\n   │  ├─ Mean Activation: 0.151\n   │  ├─ Activation Area Coverage: 10.5%\n   │  ├─ Activation Intensity: Very High\n   │  └─ Focal Points: Multiple distributed foci\n   ├─ Anatomical Segmentation:\n   │  ├─ Left Lung: 410.0% coverage\n   │  ├─ Right Lung: 400.0% coverage\n   │  ├─ Facies Diaphragmatica: 540.0% coverage\n   │  ├─ Heart: 260.0% coverage\n   │  ├─ Mediastinum: 130.0% coverage\n   │  ├─ Left Hilus Pulmonis: 30.0% coverage\n   │  ├─ Right Hilus Pulmonis: 40.0% coverage\n   ├─ Spatial Distribution:\n   │  ├─ Primary Quadrant: Central\n   │  ├─ Secondary Areas: None\n   │  └─ Distribution Pattern: Focal\n   ├─ Clinical Description: AI multi-modal analysis detected effusion with 59.7% classification confidence. GradCAM analysis reveals very high intensity activation (max: 1.000) covering 10.5% of the region of interest. Distribution pattern: focal with primary focus in central region.\n   ├─ Differential Considerations: Possible small effusion vs normal variant vs technical factors. Consider clinical context and lateral decubitus views for confirmation. Low-moderate confidence finding requires clinical correlation for confirmation.\n   └─ Recommended Follow-up: Thoracentesis for significant effusion. Pleural fluid analysis to distinguish transudate vs exudate. Treat underlying condition. Monitor with serial imaging. Moderate AI confidence suggests clinical correlation is particularly important for management decisions.\n\n12. LUNG OPACITY:\n   ├─ Classification Probability: 59.7%\n   ├─ Confidence Level: Mild\n   ├─ Primary Location: pulmonary parenchyma with increased density\n   ├─ Severity Assessment: Moderate probability\n   ├─ GradCAM Analysis:\n   │  ├─ Maximum Activation: 1.000\n   │  ├─ Mean Activation: 0.261\n   │  ├─ Activation Area Coverage: 14.4%\n   │  ├─ Activation Intensity: Very High\n   │  └─ Focal Points: Multiple distributed foci\n   ├─ Anatomical Segmentation:\n   │  ├─ Left Lung: 410.0% coverage\n   │  ├─ Right Lung: 400.0% coverage\n   │  ├─ Left Hilus Pulmonis: 30.0% coverage\n   │  ├─ Right Hilus Pulmonis: 40.0% coverage\n   │  ├─ Mediastinum: 130.0% coverage\n   │  ├─ Facies Diaphragmatica: 540.0% coverage\n   │  ├─ Heart: 260.0% coverage\n   ├─ Spatial Distribution:\n   │  ├─ Primary Quadrant: Central\n   │  ├─ Secondary Areas: None\n   │  └─ Distribution Pattern: Focal\n   ├─ Clinical Description: AI multi-modal analysis detected lung opacity with 59.7% classification confidence. GradCAM analysis reveals very high intensity activation (max: 1.000) covering 14.4% of the region of interest. Distribution pattern: focal with primary focus in central region.\n   ├─ Differential Considerations: Possible opacity vs overlapping structures vs patient positioning. Additional views or advanced imaging may be needed. Low-moderate confidence finding requires clinical correlation for confirmation.\n   └─ Recommended Follow-up: Additional imaging for characterization. Clinical correlation with symptoms. Targeted evaluation based on clinical context. Moderate AI confidence suggests clinical correlation is particularly important for management decisions.\n\n13. PNEUMOTHORAX:\n   ├─ Classification Probability: 57.8%\n   ├─ Confidence Level: Mild\n   ├─ Primary Location: pleural space with visible pleural line\n   ├─ Severity Assessment: Moderate probability\n   ├─ GradCAM Analysis:\n   │  ├─ Maximum Activation: 0.999\n   │  ├─ Mean Activation: 0.290\n   │  ├─ Activation Area Coverage: 16.7%\n   │  ├─ Activation Intensity: Very High\n   │  └─ Focal Points: Multiple distributed foci\n   ├─ Anatomical Segmentation:\n   │  ├─ Left Lung: 410.0% coverage\n   │  ├─ Right Lung: 400.0% coverage\n   │  ├─ Mediastinum: 130.0% coverage\n   │  ├─ Facies Diaphragmatica: 540.0% coverage\n   │  ├─ Left Clavicle: 50.0% coverage\n   │  ├─ Right Clavicle: 50.0% coverage\n   │  ├─ Left Scapula: 150.0% coverage\n   │  ├─ Right Scapula: 140.0% coverage\n   ├─ Spatial Distribution:\n   │  ├─ Primary Quadrant: Central\n   │  ├─ Secondary Areas: None\n   │  └─ Distribution Pattern: Focal\n   ├─ Clinical Description: AI multi-modal analysis detected pneumothorax with 57.8% classification confidence. GradCAM analysis reveals very high intensity activation (max: 0.999) covering 16.7% of the region of interest. Distribution pattern: focal with primary focus in central region.\n   ├─ Differential Considerations: Possible pneumothorax vs artifact vs normal variant. Distinguish from skin folds on supine films. Clinical correlation essential. Low-moderate confidence finding requires clinical correlation for confirmation.\n   └─ Recommended Follow-up: Small pneumothorax (<20%) may be managed conservatively with oxygen therapy and observation. Repeat CXR in 6-12 hours. Consider chest tube if enlarging. Moderate AI confidence suggests clinical correlation is particularly important for management decisions.\n\n14. CONSOLIDATION:\n   ├─ Classification Probability: 57.6%\n   ├─ Confidence Level: Mild\n   ├─ Primary Location: consolidated lung parenchyma with air bronchograms\n   ├─ Severity Assessment: Moderate probability\n   ├─ GradCAM Analysis:\n   │  ├─ Maximum Activation: 1.000\n   │  ├─ Mean Activation: 0.279\n   │  ├─ Activation Area Coverage: 17.0%\n   │  ├─ Activation Intensity: Very High\n   │  └─ Focal Points: Multiple distributed foci\n   ├─ Anatomical Segmentation:\n   │  ├─ Left Lung: 410.0% coverage\n   │  ├─ Right Lung: 400.0% coverage\n   │  ├─ Left Hilus Pulmonis: 30.0% coverage\n   │  ├─ Right Hilus Pulmonis: 40.0% coverage\n   │  ├─ Mediastinum: 130.0% coverage\n   │  ├─ Facies Diaphragmatica: 540.0% coverage\n   │  ├─ Heart: 260.0% coverage\n   ├─ Spatial Distribution:\n   │  ├─ Primary Quadrant: Central\n   │  ├─ Secondary Areas: None\n   │  └─ Distribution Pattern: Focal\n   ├─ Clinical Description: AI multi-modal analysis detected consolidation with 57.6% classification confidence. GradCAM analysis reveals very high intensity activation (max: 1.000) covering 17.0% of the region of interest. Distribution pattern: focal with primary focus in central region.\n   ├─ Differential Considerations: Possible consolidation vs overlapping structures vs technical factors. Additional views or CT may help characterization. Low-moderate confidence finding requires clinical correlation for confirmation.\n   └─ Recommended Follow-up: Clinical correlation for infectious vs inflammatory cause. Antibiotic therapy if indicated. Follow-up imaging in 4-6 weeks to ensure resolution. Moderate AI confidence suggests clinical correlation is particularly important for management decisions.\n\n15. FRACTURE:\n   ├─ Classification Probability: 57.2%\n   ├─ Confidence Level: Mild\n   ├─ Primary Location: osseous structures including ribs and thoracic skeleton\n   ├─ Severity Assessment: Moderate probability\n   ├─ GradCAM Analysis:\n   │  ├─ Maximum Activation: 1.000\n   │  ├─ Mean Activation: 0.207\n   │  ├─ Activation Area Coverage: 13.9%\n   │  ├─ Activation Intensity: Very High\n   │  └─ Focal Points: Multiple distributed foci\n   ├─ Anatomical Segmentation:\n   │  ├─ Left Clavicle: 50.0% coverage\n   │  ├─ Right Clavicle: 50.0% coverage\n   │  ├─ Left Scapula: 150.0% coverage\n   │  ├─ Right Scapula: 140.0% coverage\n   │  ├─ Spine: 310.0% coverage\n   │  ├─ Mediastinum: 130.0% coverage\n   │  ├─ Left Lung: 410.0% coverage\n   │  ├─ Right Lung: 400.0% coverage\n   │  ├─ Facies Diaphragmatica: 540.0% coverage\n   ├─ Spatial Distribution:\n   │  ├─ Primary Quadrant: Central\n   │  ├─ Secondary Areas: None\n   │  └─ Distribution Pattern: Focal\n   ├─ Clinical Description: AI multi-modal analysis detected fracture with 57.2% classification confidence. GradCAM analysis reveals very high intensity activation (max: 1.000) covering 13.9% of the region of interest. Distribution pattern: focal with primary focus in central region.\n   ├─ Differential Considerations: Possible fracture vs overlying structures vs technical factors. Additional views or CT may clarify findings. Low-moderate confidence finding requires clinical correlation for confirmation.\n   └─ Recommended Follow-up: Pain management and supportive care. Assess for underlying pathologic process. Follow-up imaging to monitor healing. Moderate AI confidence suggests clinical correlation is particularly important for management decisions.\n\n16. LUNG LESION:\n   ├─ Classification Probability: 55.2%\n   ├─ Confidence Level: Mild\n   ├─ Primary Location: focal pulmonary abnormality\n   ├─ Severity Assessment: Moderate probability\n   ├─ GradCAM Analysis:\n   │  ├─ Maximum Activation: 1.000\n   │  ├─ Mean Activation: 0.220\n   │  ├─ Activation Area Coverage: 15.1%\n   │  ├─ Activation Intensity: Very High\n   │  └─ Focal Points: Multiple distributed foci\n   ├─ Anatomical Segmentation:\n   │  ├─ Left Lung: 410.0% coverage\n   │  ├─ Right Lung: 400.0% coverage\n   │  ├─ Left Hilus Pulmonis: 30.0% coverage\n   │  ├─ Right Hilus Pulmonis: 40.0% coverage\n   │  ├─ Mediastinum: 130.0% coverage\n   │  ├─ Facies Diaphragmatica: 540.0% coverage\n   │  ├─ Heart: 260.0% coverage\n   ├─ Spatial Distribution:\n   │  ├─ Primary Quadrant: Central\n   │  ├─ Secondary Areas: None\n   │  └─ Distribution Pattern: Focal\n   ├─ Clinical Description: AI multi-modal analysis detected lung lesion with 55.2% classification confidence. GradCAM analysis reveals very high intensity activation (max: 1.000) covering 15.1% of the region of interest. Distribution pattern: focal with primary focus in central region.\n   ├─ Differential Considerations: Possible lung lesion vs normal variant vs technical artifact. Follow-up imaging and clinical correlation recommended. Low-moderate confidence finding requires clinical correlation for confirmation.\n   └─ Recommended Follow-up: Contrast-enhanced CT for characterization. Clinical correlation with symptoms and risk factors. Appropriate specialist referral based on findings. Moderate AI confidence suggests clinical correlation is particularly important for management decisions.\n\n17. EDEMA:\n   ├─ Classification Probability: 54.8%\n   ├─ Confidence Level: Mild\n   ├─ Primary Location: bilateral perihilar and lower lung zones\n   ├─ Severity Assessment: Moderate probability\n   ├─ GradCAM Analysis:\n   │  ├─ Maximum Activation: 0.999\n   │  ├─ Mean Activation: 0.090\n   │  ├─ Activation Area Coverage: 5.2%\n   │  ├─ Activation Intensity: Very High\n   │  └─ Focal Points: Multiple distributed foci\n   ├─ Anatomical Segmentation:\n   │  ├─ Left Lung: 410.0% coverage\n   │  ├─ Right Lung: 400.0% coverage\n   │  ├─ Heart: 260.0% coverage\n   │  ├─ Left Hilus Pulmonis: 30.0% coverage\n   │  ├─ Right Hilus Pulmonis: 40.0% coverage\n   │  ├─ Mediastinum: 130.0% coverage\n   │  ├─ Facies Diaphragmatica: 540.0% coverage\n   │  ├─ Aorta: 30.0% coverage\n   ├─ Spatial Distribution:\n   │  ├─ Primary Quadrant: Central\n   │  ├─ Secondary Areas: None\n   │  └─ Distribution Pattern: Focal\n   ├─ Clinical Description: AI multi-modal analysis detected edema with 54.8% classification confidence. GradCAM analysis reveals very high intensity activation (max: 0.999) covering 5.2% of the region of interest. Distribution pattern: focal with primary focus in central region.\n   ├─ Differential Considerations: Possible early edema vs bilateral pneumonia vs other causes of bilateral opacities. Clinical correlation with cardiac status essential. Low-moderate confidence finding requires clinical correlation for confirmation.\n   └─ Recommended Follow-up: Optimize heart failure management with diuretics and ACE inhibitors/ARBs. Monitor electrolytes and renal function. Echocardiography to assess cardiac function. Follow-up CXR in 24-48 hours. Moderate AI confidence suggests clinical correlation is particularly important for management decisions.\n\n18. PNEUMONIA:\n   ├─ Classification Probability: 53.7%\n   ├─ Confidence Level: Mild\n   ├─ Primary Location: consolidated pulmonary segments\n   ├─ Severity Assessment: Moderate probability\n   ├─ GradCAM Analysis:\n   │  ├─ Maximum Activation: 1.000\n   │  ├─ Mean Activation: 0.161\n   │  ├─ Activation Area Coverage: 13.8%\n   │  ├─ Activation Intensity: Very High\n   │  └─ Focal Points: Multiple distributed foci\n   ├─ Anatomical Segmentation:\n   │  ├─ Left Lung: 410.0% coverage\n   │  ├─ Right Lung: 400.0% coverage\n   │  ├─ Left Hilus Pulmonis: 30.0% coverage\n   │  ├─ Right Hilus Pulmonis: 40.0% coverage\n   │  ├─ Mediastinum: 130.0% coverage\n   │  ├─ Facies Diaphragmatica: 540.0% coverage\n   │  ├─ Heart: 260.0% coverage\n   ├─ Spatial Distribution:\n   │  ├─ Primary Quadrant: Central\n   │  ├─ Secondary Areas: None\n   │  └─ Distribution Pattern: Focal\n   ├─ Clinical Description: AI multi-modal analysis detected pneumonia with 53.7% classification confidence. GradCAM analysis reveals very high intensity activation (max: 1.000) covering 13.8% of the region of interest. Distribution pattern: focal with primary focus in central region.\n   ├─ Differential Considerations: Consider pneumonia vs atelectasis, aspiration, or other causes of consolidation. Clinical correlation with symptoms, laboratory findings essential. Low-moderate confidence finding requires clinical correlation for confirmation.\n   └─ Recommended Follow-up: Antibiotic therapy as appropriate for community vs hospital-acquired pneumonia. Outpatient management with close follow-up. Repeat CXR in 4-6 weeks if symptoms persist or worsen. Moderate AI confidence suggests clinical correlation is particularly important for management decisions.\n\n19. HERNIA:\n   ├─ Classification Probability: 50.3%\n   ├─ Confidence Level: Mild\n   ├─ Primary Location: diaphragmatic region with herniated contents\n   ├─ Severity Assessment: Moderate probability\n   ├─ GradCAM Analysis:\n   │  ├─ Maximum Activation: 0.999\n   │  ├─ Mean Activation: 0.273\n   │  ├─ Activation Area Coverage: 20.3%\n   │  ├─ Activation Intensity: Very High\n   │  └─ Focal Points: Multiple distributed foci\n   ├─ Anatomical Segmentation:\n   │  ├─ Facies Diaphragmatica: 540.0% coverage\n   │  ├─ Mediastinum: 130.0% coverage\n   │  ├─ Heart: 260.0% coverage\n   │  ├─ Weasand: 80.0% coverage\n   │  ├─ Left Lung: 410.0% coverage\n   │  ├─ Right Lung: 400.0% coverage\n   │  ├─ Aorta: 30.0% coverage\n   ├─ Spatial Distribution:\n   │  ├─ Primary Quadrant: Central\n   │  ├─ Secondary Areas: None\n   │  └─ Distribution Pattern: Focal\n   ├─ Clinical Description: AI multi-modal analysis detected hernia with 50.3% classification confidence. GradCAM analysis reveals very high intensity activation (max: 0.999) covering 20.3% of the region of interest. Distribution pattern: focal with primary focus in central region.\n   ├─ Differential Considerations: Possible hernia vs normal variant vs technical factors. Additional imaging and clinical correlation recommended. Low-moderate confidence finding requires clinical correlation for confirmation.\n   └─ Recommended Follow-up: Surgical evaluation for repair consideration. Assess symptoms and functional impact. CT imaging for planning if surgery indicated. Moderate AI confidence suggests clinical correlation is particularly important for management decisions.\n\nANATOMICAL COVERAGE SUMMARY:\n==========================\nTotal Anatomical Regions Identified: 14\n\nLow Coverage Regions (<10%):\n  • Facies Diaphragmatica: 5.4% coverage\n  • Left Lung: 4.1% coverage\n  • Right Lung: 4.0% coverage\n  • Spine: 3.1% coverage\n  • Heart: 2.6% coverage\n  • Left Scapula: 1.5% coverage\n  • Right Scapula: 1.4% coverage\n  • Mediastinum: 1.3% coverage\n  • Weasand: 0.8% coverage\n  • Left Clavicle: 0.5% coverage\n  • Right Clavicle: 0.5% coverage\n  • Right Hilus Pulmonis: 0.4% coverage\n  • Left Hilus Pulmonis: 0.3% coverage\n  • Aorta: 0.3% coverage\n\nGRADCAM ACTIVATION SUMMARY:\n==========================\nTotal Pathologies with GradCAM Analysis: 18\n\nATELECTASIS:\n  ├─ Maximum Activation: 1.000\n  ├─ Mean Activation: 0.217\n  └─ Activation Coverage: 17.3%\n\nCONSOLIDATION:\n  ├─ Maximum Activation: 1.000\n  ├─ Mean Activation: 0.279\n  └─ Activation Coverage: 17.0%\n\nINFILTRATION:\n  ├─ Maximum Activation: 0.999\n  ├─ Mean Activation: 0.376\n  └─ Activation Coverage: 32.2%\n\nPNEUMOTHORAX:\n  ├─ Maximum Activation: 0.999\n  ├─ Mean Activation: 0.290\n  └─ Activation Coverage: 16.7%\n\nEDEMA:\n  ├─ Maximum Activation: 0.999\n  ├─ Mean Activation: 0.090\n  └─ Activation Coverage: 5.2%\n\nEMPHYSEMA:\n  ├─ Maximum Activation: 1.000\n  ├─ Mean Activation: 0.118\n  └─ Activation Coverage: 2.6%\n\nFIBROSIS:\n  ├─ Maximum Activation: 0.999\n  ├─ Mean Activation: 0.200\n  └─ Activation Coverage: 15.3%\n\nEFFUSION:\n  ├─ Maximum Activation: 1.000\n  ├─ Mean Activation: 0.151\n  └─ Activation Coverage: 10.5%\n\nPNEUMONIA:\n  ├─ Maximum Activation: 1.000\n  ├─ Mean Activation: 0.161\n  └─ Activation Coverage: 13.8%\n\nPLEURAL_THICKENING:\n  ├─ Maximum Activation: 1.000\n  ├─ Mean Activation: 0.258\n  └─ Activation Coverage: 13.0%\n\nCARDIOMEGALY:\n  ├─ Maximum Activation: 0.999\n  ├─ Mean Activation: 0.128\n  └─ Activation Coverage: 6.7%\n\nNODULE:\n  ├─ Maximum Activation: 1.000\n  ├─ Mean Activation: 0.223\n  └─ Activation Coverage: 9.2%\n\nMASS:\n  ├─ Maximum Activation: 1.000\n  ├─ Mean Activation: 0.209\n  └─ Activation Coverage: 8.0%\n\nHERNIA:\n  ├─ Maximum Activation: 0.999\n  ├─ Mean Activation: 0.273\n  └─ Activation Coverage: 20.3%\n\nLUNG LESION:\n  ├─ Maximum Activation: 1.000\n  ├─ Mean Activation: 0.220\n  └─ Activation Coverage: 15.1%\n\nFRACTURE:\n  ├─ Maximum Activation: 1.000\n  ├─ Mean Activation: 0.207\n  └─ Activation Coverage: 13.9%\n\nLUNG OPACITY:\n  ├─ Maximum Activation: 1.000\n  ├─ Mean Activation: 0.261\n  └─ Activation Coverage: 14.4%\n\nENLARGED CARDIOMEDIASTINUM:\n  ├─ Maximum Activation: 1.000\n  ├─ Mean Activation: 0.123\n  └─ Activation Coverage: 8.0%\n\nCOMPREHENSIVE AI METRICS:\n========================\nClassification Analysis:\n  ├─ Total Pathologies: 18\n  ├─ High Confidence Findings: 0\n  ├─ Average Probability: 59.3%\n  └─ Maximum Probability: 64.8%\n\nSegmentation Analysis:\n  ├─ Total Regions: 14\n  ├─ Average Coverage: 1.9%\n  └─ Well-Segmented Regions: 0\n\nGradCAM Analysis:\n  ├─ Total Activations: 18\n  └─ High Intensity Activations: 18\n\nCLINICAL RECOMMENDATIONS:\n========================\n1. Clinical correlation strongly recommended for AI-detected abnormalities\n2. Multidisciplinary approach recommended given multiple potential abnormalities\n3. Follow-up imaging to assess progression or response to treatment\n\nIMAGE QUALITY & TECHNICAL ASSESSMENT:\n====================================\nLimited image quality for comprehensive AI analysis. Limited image quality may affect diagnostic confidence. Average anatomical coverage: 1.9% (range: 0.3%-5.4%). Limited visualization: Left Lung, Right Lung, Heart, Mediastinum. Total anatomical structures identified: 14. Image quality may limit detailed analysis; clinical correlation especially important.\n\nCOMPREHENSIVE ANALYSIS METRICS:\n==============================\n- Total Pathologies Detected: 18\n- Overall AI Confidence Score: 70.0%\n- Analysis Modalities: Deep Learning Classification + Anatomical Segmentation + GradCAM Activation Mapping\n- Processing Efficiency: 0.00 seconds\n- Report Comprehensiveness: Enhanced with multi-modal AI integration\n\nDATA QUALITY & COMPLETENESS ASSESSMENT:\n=======================================\nOverall Pipeline Completeness: 100%\nSuccessful Components: 3/3\nOverall Data Quality: Excellent\n\nComponent Quality Breakdown:\n├─ Classification: Excellent (18 pathologies)\n├─ Segmentation: Good (14 regions)\n└─ GradCAM: Excellent (18 activations)\n\n=======================================\nEND OF COMPREHENSIVE AI MEDICAL REPORT\n======================================="
+  },
+  "processing_summary": {
+    "total_processing_time": 22.65151309967041,
+    "vlm_processing_time": 0.004415988922119141,
+    "ai_pipeline_time": 13.958770036697388,
+    "timestamp": 1757587822.880437
+  }
+}
