@@ -1,0 +1,419 @@
+{
+    "openapi": "3.1.0",
+    "info": {
+        "title": "Chest X-Ray AI Analysis API",
+        "description": "API for multi-label classification, segmentation, Grad-CAM, and report generation.",
+        "version": "0.1.0"
+    },
+    "paths": {
+        "/": {
+            "get": {
+                "summary": "Root",
+                "operationId": "root__get",
+                "responses": {
+                    "200": {
+                        "description": "Successful Response",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/ping": {
+            "get": {
+                "summary": "Ping",
+                "description": "Simple liveness-probe endpoint.",
+                "operationId": "ping_ping_get",
+                "responses": {
+                    "200": {
+                        "description": "Successful Response",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/predict/classification": {
+            "post": {
+                "tags": [
+                    "predict"
+                ],
+                "summary": "DenseNet-121 inference (18 raw probabilities)",
+                "operationId": "classification_endpoint_predict_classification_post",
+                "requestBody": {
+                    "content": {
+                        "multipart/form-data": {
+                            "schema": {
+                                "$ref": "#/components/schemas/Body_classification_endpoint_predict_classification_post"
+                            }
+                        }
+                    },
+                    "required": true
+                },
+                "responses": {
+                    "200": {
+                        "description": "List of probability dicts in request order",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "Validation Error",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/HTTPValidationError"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/predict/segmentation": {
+            "post": {
+                "tags": [
+                    "predict"
+                ],
+                "summary": "Run image segmentation",
+                "operationId": "segment_endpoint_predict_segmentation_post",
+                "requestBody": {
+                    "content": {
+                        "multipart/form-data": {
+                            "schema": {
+                                "$ref": "#/components/schemas/Body_segment_endpoint_predict_segmentation_post"
+                            }
+                        }
+                    },
+                    "required": true
+                },
+                "responses": {
+                    "200": {
+                        "description": "Successful Response",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "Validation Error",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/HTTPValidationError"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/predict/gradcam": {
+            "post": {
+                "tags": [
+                    "predict"
+                ],
+                "summary": "Predict Gradcam",
+                "description": "Enhanced Grad-CAM API with clinical validation and optimal configurations.\n\nFeatures:\n- Pathology-specific optimal configurations\n- Clinical relevance metrics\n- Anatomical targeting validation\n- Detailed activation zone analysis",
+                "operationId": "predict_gradcam_predict_gradcam_post",
+                "requestBody": {
+                    "content": {
+                        "multipart/form-data": {
+                            "schema": {
+                                "$ref": "#/components/schemas/Body_predict_gradcam_predict_gradcam_post"
+                            }
+                        }
+                    },
+                    "required": true
+                },
+                "responses": {
+                    "200": {
+                        "description": "Successful Response",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "Validation Error",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/HTTPValidationError"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/predict/full-analysis": {
+            "post": {
+                "tags": [
+                    "predict"
+                ],
+                "summary": "Classification + Segmentation + GradCAM + Report Generation",
+                "operationId": "full_analysis_endpoint_predict_full_analysis_post",
+                "requestBody": {
+                    "content": {
+                        "multipart/form-data": {
+                            "schema": {
+                                "$ref": "#/components/schemas/Body_full_analysis_endpoint_predict_full_analysis_post"
+                            }
+                        }
+                    },
+                    "required": true
+                },
+                "responses": {
+                    "200": {
+                        "description": "Successful Response",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "Validation Error",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/HTTPValidationError"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "components": {
+        "schemas": {
+            "Body_classification_endpoint_predict_classification_post": {
+                "properties": {
+                    "files": {
+                        "items": {
+                            "type": "string",
+                            "format": "binary"
+                        },
+                        "type": "array",
+                        "title": "Files",
+                        "description": "1‒N JPEG/PNG/DICOM CXRs"
+                    },
+                    "establishment_id": {
+                        "type": "string",
+                        "title": "Establishment Id",
+                        "description": "Establishment identifier (auto-generated if empty)",
+                        "default": ""
+                    },
+                    "patient_id": {
+                        "type": "string",
+                        "title": "Patient Id",
+                        "description": "Patient identifier (auto-generated if empty)",
+                        "default": ""
+                    },
+                    "study_id": {
+                        "type": "string",
+                        "title": "Study Id",
+                        "description": "Study identifier (auto-generated if empty)",
+                        "default": ""
+                    }
+                },
+                "type": "object",
+                "required": [
+                    "files"
+                ],
+                "title": "Body_classification_endpoint_predict_classification_post"
+            },
+            "Body_full_analysis_endpoint_predict_full_analysis_post": {
+                "properties": {
+                    "file": {
+                        "type": "string",
+                        "format": "binary",
+                        "title": "File",
+                        "description": "JPEG/PNG/DICOM CXR"
+                    },
+                    "establishment_id": {
+                        "type": "string",
+                        "title": "Establishment Id",
+                        "description": "Optional establishment ID",
+                        "default": ""
+                    },
+                    "patient_id": {
+                        "type": "string",
+                        "title": "Patient Id",
+                        "description": "Optional patient ID",
+                        "default": ""
+                    },
+                    "study_id": {
+                        "type": "string",
+                        "title": "Study Id",
+                        "description": "Optional study ID",
+                        "default": ""
+                    }
+                },
+                "type": "object",
+                "required": [
+                    "file"
+                ],
+                "title": "Body_full_analysis_endpoint_predict_full_analysis_post"
+            },
+            "Body_predict_gradcam_predict_gradcam_post": {
+                "properties": {
+                    "file": {
+                        "type": "string",
+                        "format": "binary",
+                        "title": "File"
+                    },
+                    "establishment_id": {
+                        "type": "string",
+                        "title": "Establishment Id",
+                        "description": "Establishment identifier (auto-generated if empty)",
+                        "default": ""
+                    },
+                    "patient_id": {
+                        "type": "string",
+                        "title": "Patient Id",
+                        "description": "Patient ID (auto-generated if empty)",
+                        "default": ""
+                    },
+                    "study_id": {
+                        "type": "string",
+                        "title": "Study Id",
+                        "description": "Study ID (auto-generated if empty)",
+                        "default": ""
+                    },
+                    "include_metrics": {
+                        "type": "boolean",
+                        "title": "Include Metrics",
+                        "description": "Include clinical relevance metrics",
+                        "default": true
+                    },
+                    "include_config_details": {
+                        "type": "boolean",
+                        "title": "Include Config Details",
+                        "description": "Include configuration details",
+                        "default": false
+                    },
+                    "custom_pathology": {
+                        "anyOf": [
+                            {
+                                "type": "string"
+                            },
+                            {
+                                "type": "null"
+                            }
+                        ],
+                        "title": "Custom Pathology",
+                        "description": "Focus on specific pathology"
+                    },
+                    "show_contours": {
+                        "type": "boolean",
+                        "title": "Show Contours",
+                        "description": "Show anatomical contours for relevant regions",
+                        "default": true
+                    },
+                    "show_labels": {
+                        "type": "boolean",
+                        "title": "Show Labels",
+                        "description": "Show anatomical labels with arrows",
+                        "default": true
+                    }
+                },
+                "type": "object",
+                "required": [
+                    "file"
+                ],
+                "title": "Body_predict_gradcam_predict_gradcam_post"
+            },
+            "Body_segment_endpoint_predict_segmentation_post": {
+                "properties": {
+                    "file": {
+                        "type": "string",
+                        "format": "binary",
+                        "title": "File"
+                    },
+                    "establishment_id": {
+                        "type": "string",
+                        "title": "Establishment Id",
+                        "description": "Establishment identifier (auto-generated if empty)",
+                        "default": ""
+                    },
+                    "patient_id": {
+                        "type": "string",
+                        "title": "Patient Id",
+                        "description": "Patient ID (auto-generated if empty)",
+                        "default": ""
+                    },
+                    "study_id": {
+                        "type": "string",
+                        "title": "Study Id",
+                        "description": "Study ID (auto-generated if empty)",
+                        "default": ""
+                    }
+                },
+                "type": "object",
+                "required": [
+                    "file"
+                ],
+                "title": "Body_segment_endpoint_predict_segmentation_post"
+            },
+            "HTTPValidationError": {
+                "properties": {
+                    "detail": {
+                        "items": {
+                            "$ref": "#/components/schemas/ValidationError"
+                        },
+                        "type": "array",
+                        "title": "Detail"
+                    }
+                },
+                "type": "object",
+                "title": "HTTPValidationError"
+            },
+            "ValidationError": {
+                "properties": {
+                    "loc": {
+                        "items": {
+                            "anyOf": [
+                                {
+                                    "type": "string"
+                                },
+                                {
+                                    "type": "integer"
+                                }
+                            ]
+                        },
+                        "type": "array",
+                        "title": "Location"
+                    },
+                    "msg": {
+                        "type": "string",
+                        "title": "Message"
+                    },
+                    "type": {
+                        "type": "string",
+                        "title": "Error Type"
+                    }
+                },
+                "type": "object",
+                "required": [
+                    "loc",
+                    "msg",
+                    "type"
+                ],
+                "title": "ValidationError"
+            }
+        }
+    }
+}

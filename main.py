@@ -4,7 +4,7 @@ load_dotenv(".env")
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
-from routes import upload, classify, segment, gradcam, report, full
+from routes import upload, classify, segment, gradcam, full
 
 app = FastAPI(
     title="Chest X-Ray AI Analysis API",
@@ -30,9 +30,8 @@ async def ping():
     """Simple liveness-probe endpoint."""
     return {"msg": "pong"}
 
-# app.include_router(upload.router)
+app.include_router(upload.router)
 app.include_router(classify.router)
 app.include_router(segment.router)
 app.include_router(gradcam.router)
 app.include_router(full.router)
-# app.include_router(report.router)
