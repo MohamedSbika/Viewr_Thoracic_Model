@@ -1,7 +1,10 @@
 #!/bin/bash
 
 # Docker startup script for CXR AI Analysis System
-# This script starts both the FastAPI backend and Streamlit frontend
+# Thisecho ""
+echo "🚀 Starting API server on 0.0.0.0:8000..."
+conda run -n cxr-ai uvicorn main:app --host 0.0.0.0 --port 8000 &
+API_PID=$!ipt starts both the FastAPI backend and Streamlit frontend
 
 echo "🫁 Starting CXR AI Analysis System in Docker..."
 echo "=============================================="
@@ -28,7 +31,7 @@ echo "📥 Pre-downloading and initializing all AI models..."
 echo "⏳ This may take a few minutes on first run..."
 
 # Run a Python script to load all models and exit
-python3 << 'EOF'
+conda run -n cxr-ai python << 'EOF'
 import sys
 import os
 sys.path.append('/app/cxr-ai')
@@ -102,7 +105,7 @@ done
 
 # Start the Streamlit app
 echo "🎨 Starting Streamlit interface on 0.0.0.0:8501..."
-streamlit run app.py --server.port 8501 --server.address 0.0.0.0 &
+conda run -n cxr-ai streamlit run app.py --server.port 8501 --server.address 0.0.0.0 &
 STREAMLIT_PID=$!
 
 # Wait a moment for Streamlit to start
