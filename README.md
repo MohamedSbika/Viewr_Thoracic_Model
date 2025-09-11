@@ -2,6 +2,13 @@
 
 A comprehensive medical imaging analysis API that combines pretrained deep learning models to provide automated chest X-ray analysis with classification, segmentation, and explainable AI capabilities.
 
+## 📚 Documentation
+
+- [📖 **README**](README.md) - Project overview and quick start
+- [🚀 **API Reference**](API_REFERENCE.md) - Complete API endpoint documentation
+- [🧠 **Model Documentation**](MODEL_DOCUMENTATION.md) - AI models and implementations
+- [📊 **Benchmarks**](BENCHMARKS.md) - Performance metrics and validation results
+
 ## 🚀 Features
 
 ### AI Models
